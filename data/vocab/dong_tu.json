@@ -3689,7 +3689,7 @@
     "term": "乗る",
     "reading": "のる",
     "romaji": "noru",
-    "meaning": "đi, lên [tàu] [Nhóm 1: 乗ります]",
+    "meaning": "lên, trèo lên, bước lên [Nhóm 1: 乗ります]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3734,7 +3734,7 @@
     "term": "降りる",
     "reading": "おりる",
     "romaji": "oriru",
-    "meaning": "xuống [tàu] [Nhóm 2: 降ります]",
+    "meaning": "xuống, bước xuống, trèo xuống [Nhóm 2: 降ります]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3779,7 +3779,7 @@
     "term": "乗り換える",
     "reading": "のりかえる",
     "romaji": "norikaeru",
-    "meaning": "chuyển, đổi (tàu) [Nhóm 2: 乗り換えます]",
+    "meaning": "đổi chuyến, chuyển sang [Nhóm 2: 乗り換えます]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3824,7 +3824,7 @@
     "term": "浴びる",
     "reading": "あびる",
     "romaji": "abiru",
-    "meaning": "tắm [vòi hoa sen] [Nhóm 2: 浴びます]",
+    "meaning": "tắm, dội lên người [Nhóm 2: 浴びます]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3869,7 +3869,7 @@
     "term": "入れる",
     "reading": "いれる",
     "romaji": "ireru",
-    "meaning": "cho vào, bỏ vào [Nhóm 2: 入れます]",
+    "meaning": "nhét vào, bỏ vào, cho vào [Nhóm 2: 入れます]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3914,7 +3914,7 @@
     "term": "出す",
     "reading": "だす",
     "romaji": "dasu",
-    "meaning": "lấy ra, rút (tiền) [Nhóm 1: 出します]",
+    "meaning": "lôi ra, móc ra, rút ra [Nhóm 1: 出します]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -3959,7 +3959,7 @@
     "term": "入る",
     "reading": "はいる",
     "romaji": "hairu",
-    "meaning": "vào, nhập học [đại học] [Nhóm 1: 入ります]",
+    "meaning": "chui vào, đi vào, bước vào [Nhóm 1: 入ります]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -4004,7 +4004,7 @@
     "term": "出る",
     "reading": "でる",
     "romaji": "deru",
-    "meaning": "ra, tốt nghiệp [đại học] [Nhóm 2: 出ます]",
+    "meaning": "chui ra, đi ra, bước ra [Nhóm 2: 出ます]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -4049,7 +4049,7 @@
     "term": "辞める",
     "reading": "やめる",
     "romaji": "yameru",
-    "meaning": "bỏ, thôi [việc công ty] [Nhóm 2: 辞めます]",
+    "meaning": "nghỉ việc, bỏ, thôi [Nhóm 2: 辞めます]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
@@ -4094,7 +4094,7 @@
     "term": "押す",
     "reading": "おす",
     "romaji": "osu",
-    "meaning": "bấm, ấn (nút) [Nhóm 1: 押します]",
+    "meaning": "ấn, bấm, đẩy [Nhóm 1: 押します]",
     "level": "N5",
     "type": "Động từ",
     "tags": [
