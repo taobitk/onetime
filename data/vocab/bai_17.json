@@ -1,0 +1,1629 @@
+[
+  {
+    "id": 1,
+    "term": "覚える",
+    "reading": "おぼえる",
+    "romaji": "oboeru",
+    "meaning": "nhớ, ghi nhớ [Nhóm 2: 覚えます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:study",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつまでに言葉を覚えるの？",
+      "polite": "いつまでに言葉を覚えますか？",
+      "reading": "いつまでにことばをおぼえるの？",
+      "romaji": "itsu made ni kotoba o oboeru no?",
+      "vietnamese": "Trước khi nào bạn phải nhớ hết từ vựng vậy?",
+      "variants": [
+        "itsu made ni kotoba o oboeru no",
+        "kotoba o oboeru",
+        "khi nao nho"
+      ]
+    },
+    "answer": {
+      "short": "今週の金曜日までに覚えるよ。",
+      "reading": "こんしゅうのきんようびまでにおぼえるよ。",
+      "romaji": "konshuu no kinyoubi made ni oboeru yo.",
+      "vietnamese": "Mình sẽ nhớ trước thứ Sáu tuần này.",
+      "variants": [
+        "konshuu no kinyoubi made ni oboeru yo",
+        "kinyoubi made ni oboeru",
+        "truoc thu sau"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "新しい漢字をたくさん覚えなければなりません。",
+        "vietnamese": "Tôi phải nhớ thật nhiều chữ Hán mới."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "term": "忘れる",
+    "reading": "わすれる",
+    "romaji": "wasureru",
+    "meaning": "quên [Nhóm 2: 忘れます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "電車に何を忘れたの？",
+      "polite": "電車に何を忘れましたか？",
+      "reading": "でんしゃになにをわすれたの？",
+      "romaji": "densha ni nani o wasureta no?",
+      "vietnamese": "Bạn để quên gì trên tàu điện vậy?",
+      "variants": [
+        "densha ni nani o wasureta no",
+        "nani o wasureta",
+        "quen gi tren tau"
+      ]
+    },
+    "answer": {
+      "short": "傘を忘れちゃった。",
+      "reading": "かさをわすれちゃった。",
+      "romaji": "kasa o wasurechatta.",
+      "vietnamese": "Mình để quên mất cây dù rồi.",
+      "variants": [
+        "kasa o wasurechatta",
+        "kasa o wasureta",
+        "quen cay du"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "パスポートを忘れないでください。",
+        "vietnamese": "Xin đừng quên hộ chiếu."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "term": "なくす",
+    "reading": "なくす",
+    "romaji": "nakusu",
+    "meaning": "làm mất, đánh mất [Nhóm 1: なくします]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこで財布をなくしたの？",
+      "polite": "どこで財布をなくしましたか？",
+      "reading": "どこでさいふをなくしたの？",
+      "romaji": "doko de saifu o nakushita no?",
+      "vietnamese": "Bạn làm mất ví ở đâu vậy?",
+      "variants": [
+        "doko de saifu o nakushita no",
+        "saifu o nakushita",
+        "mat vi o dau"
+      ]
+    },
+    "answer": {
+      "short": "たぶん駅の近くでなくしたよ。",
+      "reading": "たぶんえきのちかくでなくしたよ。",
+      "romaji": "tabun eki no chikaku de nakushita yo.",
+      "vietnamese": "Chắc là mình làm mất ở gần nhà ga.",
+      "variants": [
+        "tabun eki no chikaku de nakushita yo",
+        "eki no chikaku",
+        "gan nha ga"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "家の鍵をなくしてしまいました。",
+        "vietnamese": "Tôi lỡ làm mất chìa khóa nhà rồi."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "term": "出す [レポートを ~]",
+    "reading": "だす [れぽーとを ~]",
+    "romaji": "dasu",
+    "meaning": "nộp (bài, báo cáo) [Nhóm 1: 出します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:school",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつまでにレポートを出すの？",
+      "polite": "いつまでにレポートを出しますか？",
+      "reading": "いつまでにれぽーとをだすの？",
+      "romaji": "itsu made ni repooto o dasu no?",
+      "vietnamese": "Trước khi nào phải nộp báo cáo vậy?",
+      "variants": [
+        "itsu made ni repooto o dasu no",
+        "repooto o dasu",
+        "khi nao nop bao cao"
+      ]
+    },
+    "answer": {
+      "short": "来週の月曜日までに出すよ。",
+      "reading": "らいしゅうのげつようびまでにだすよ。",
+      "romaji": "raishuu no getsuyoubi made ni dasu yo.",
+      "vietnamese": "Mình nộp trước thứ Hai tuần sau.",
+      "variants": [
+        "raishuu no getsuyoubi made ni dasu yo",
+        "getsuyoubi made ni dasu",
+        "thu hai tuan sau"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "あしたまでにレポートを出さなければなりません。",
+        "vietnamese": "Tôi phải nộp báo cáo trước ngày mai."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "term": "払う",
+    "reading": "はらう",
+    "romaji": "harau",
+    "meaning": "trả tiền, thanh toán [Nhóm 1: 払います]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:shopping",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "何でお金を払うの？",
+      "polite": "何でお金を払いますか？",
+      "reading": "なんでおかねをはらうの？",
+      "romaji": "nan de okane o harau no?",
+      "vietnamese": "Bạn trả tiền bằng gì vậy?",
+      "variants": [
+        "nan de okane o harau no",
+        "okane o harau",
+        "tra tien bang gi"
+      ]
+    },
+    "answer": {
+      "short": "カードで払うよ。",
+      "reading": "かーどではらうよ。",
+      "romaji": "kaado de harau yo.",
+      "vietnamese": "Mình trả bằng thẻ.",
+      "variants": [
+        "kaado de harau yo",
+        "kaado de harau",
+        "tra bang the"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "ここで入場料を払ってください。",
+        "vietnamese": "Xin hãy trả tiền vé vào cửa ở đây."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "term": "返す",
+    "reading": "かえす",
+    "romaji": "kaesu",
+    "meaning": "trả lại, hoàn trả [Nhóm 1: 返します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつ図書館に本を返すの？",
+      "polite": "いつ図書館に本を返しますか？",
+      "reading": "いつとしょかんにほんをかえすの？",
+      "romaji": "itsu toshokan ni hon o kaesu no?",
+      "vietnamese": "Khi nào bạn trả sách cho thư viện vậy?",
+      "variants": [
+        "itsu toshokan ni hon o kaesu no",
+        "hon o kaesu",
+        "khi nao tra sach"
+      ]
+    },
+    "answer": {
+      "short": "日曜日までに返すよ。",
+      "reading": "にちようびまでにかえすよ。",
+      "romaji": "nichiyoubi made ni kaesu yo.",
+      "vietnamese": "Mình sẽ trả trước Chủ nhật.",
+      "variants": [
+        "nichiyoubi made ni kaesu yo",
+        "nichiyoubi made ni kaesu",
+        "truoc chu nhat"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "友達に借りたCDを返しました。",
+        "vietnamese": "Tôi đã trả lại đĩa CD mượn của bạn."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "term": "出かける",
+    "reading": "でかける",
+    "romaji": "dekakeru",
+    "meaning": "đi ra ngoài [Nhóm 2: 出かけます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "週末はどこへ出かけるの？",
+      "polite": "週末はどちらへ出かけますか？",
+      "reading": "しゅうまつはどこへでかけるの？",
+      "romaji": "shuumatsu wa doko e dekakeru no?",
+      "vietnamese": "Cuối tuần bạn đi ra ngoài đâu vậy?",
+      "variants": [
+        "shuumatsu wa doko e dekakeru no",
+        "doko e dekakeru",
+        "cuoi tuan di dau"
+      ]
+    },
+    "answer": {
+      "short": "友達と買い物に出かけるよ。",
+      "reading": "ともだちとかいものにでかけるよ。",
+      "romaji": "tomodachi to kaimono ni dekakeru yo.",
+      "vietnamese": "Mình đi mua sắm cùng bạn.",
+      "variants": [
+        "tomodachi to kaimono ni dekakeru yo",
+        "kaimono ni dekakeru",
+        "di mua sam"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "もうすぐ出かけなければなりません。",
+        "vietnamese": "Tôi sắp phải đi ra ngoài rồi."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "term": "脱ぐ",
+    "reading": "ぬぐ",
+    "romaji": "nugu",
+    "meaning": "cởi (quần áo, giày) [Nhóm 1: 脱ぎます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこで靴を脱ぐの？",
+      "polite": "どこで靴を脱ぎますか？",
+      "reading": "どこでくつをぬぐの？",
+      "romaji": "doko de kutsu o nugu no?",
+      "vietnamese": "Cởi giày ở đâu vậy?",
+      "variants": [
+        "doko de kutsu o nugu no",
+        "kutsu o nugu",
+        "coi giay o dau"
+      ]
+    },
+    "answer": {
+      "short": "玄関で脱いでね。",
+      "reading": "げんかんでぬいでね。",
+      "romaji": "genkan de nuide ne.",
+      "vietnamese": "Cởi ở cửa ra vào nhé.",
+      "variants": [
+        "genkan de nuide ne",
+        "genkan de nuide",
+        "o cua ra vao"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "部屋に入るとき、靴を脱ぎます。",
+        "vietnamese": "Khi vào phòng thì cởi giày ra."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "term": "持って行く",
+    "reading": "もっていく",
+    "romaji": "motte iku",
+    "meaning": "mang đi, mang theo [Nhóm 1: 持って行きます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:action",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "旅行に何を持って行くの？",
+      "polite": "旅行に何を持って行きますか？",
+      "reading": "りょこうになにをもっていくの？",
+      "romaji": "ryokou ni nani o motte iku no?",
+      "vietnamese": "Đi du lịch bạn mang theo gì vậy?",
+      "variants": [
+        "ryokou ni nani o motte iku no",
+        "nani o motte iku",
+        "mang theo gi"
+      ]
+    },
+    "answer": {
+      "short": "カメラと薬を持って行くよ。",
+      "reading": "かめらとくすりをもっていくよ。",
+      "romaji": "kamera to kusuri o motte iku yo.",
+      "vietnamese": "Mình mang theo máy ảnh và thuốc.",
+      "variants": [
+        "kamera to kusuri o motte iku yo",
+        "motte iku yo",
+        "may anh va thuoc"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "病院へ保険証を持って行きます。",
+        "vietnamese": "Tôi mang thẻ bảo hiểm đi đến bệnh viện."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "term": "持って来る",
+    "reading": "もってくる",
+    "romaji": "motte kuru",
+    "meaning": "mang đến, đem tới [Nhóm 3: 持って来ます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:action",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "パーティーに何を持って来るの？",
+      "polite": "パーティーに何を持って来ますか？",
+      "reading": "ぱーてぃーになにをもってくるの？",
+      "romaji": "paatii ni nani o motte kuru no?",
+      "vietnamese": "Bạn mang gì đến bữa tiệc vậy?",
+      "variants": [
+        "paatii ni nani o motte kuru no",
+        "nani o motte kuru",
+        "mang gi den"
+      ]
+    },
+    "answer": {
+      "short": "おいしいケーキを持って来るよ！",
+      "reading": "おいしいけーきをもってくるよ！",
+      "romaji": "oishii keeki o motte kuru yo!",
+      "vietnamese": "Mình sẽ mang bánh ngọt ngon đến!",
+      "variants": [
+        "oishii keeki o motte kuru yo",
+        "keeki o motte kuru",
+        "mang banh ngot"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "あした辞書を持って来てください。",
+        "vietnamese": "Ngày mai hãy mang từ điển đến nhé."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "term": "心配する",
+    "reading": "しんぱいする",
+    "romaji": "shinpai suru",
+    "meaning": "lo lắng [Nhóm 3: 心配します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:emotion",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どうしてそんなに心配しているの？",
+      "polite": "どうしてそんなに心配していますか？",
+      "reading": "どうしてそんなにしんぱいしているの？",
+      "romaji": "doushite sonna ni shinpai shite iru no?",
+      "vietnamese": "Sao bạn lại lo lắng thế?",
+      "variants": [
+        "doushite sonna ni shinpai shite iru no",
+        "doushite shinpai",
+        "sao lo lang the"
+      ]
+    },
+    "answer": {
+      "short": "あした試験があるからだよ。",
+      "reading": "あしたしけんがあるからだよ。",
+      "romaji": "ashita shiken ga aru kara da yo.",
+      "vietnamese": "Tại vì ngày mai có bài thi đó.",
+      "variants": [
+        "ashita shiken ga aru kara da yo",
+        "shiken ga aru",
+        "vi mai co thi"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "大丈夫ですから、心配しないでください。",
+        "vietnamese": "Không sao đâu, xin đừng lo lắng."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "term": "残業する",
+    "reading": "ざんぎょうする",
+    "romaji": "zangyou suru",
+    "meaning": "làm thêm, làm quá giờ [Nhóm 3: 残業します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:work",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "今日は何時まで残業するの？",
+      "polite": "今日は何時まで残業しますか？",
+      "reading": "きょうはなんじまでざんぎょうするの？",
+      "romaji": "kyou wa nanji made zangyou suru no?",
+      "vietnamese": "Hôm nay bạn làm thêm đến mấy giờ vậy?",
+      "variants": [
+        "kyou wa nanji made zangyou suru no",
+        "nanji made zangyou",
+        "lam them den may gio"
+      ]
+    },
+    "answer": {
+      "short": "9時ごろまで残業するよ。",
+      "reading": "くじごろまでざんぎょうするよ。",
+      "romaji": "kuji goro made zangyou suru yo.",
+      "vietnamese": "Mình làm thêm đến khoảng 9 giờ.",
+      "variants": [
+        "kuji goro made zangyou suru yo",
+        "kuji goro made",
+        "den 9 gio"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "忙しいですから、毎日残業しなければなりません。",
+        "vietnamese": "Vì bận rộn nên ngày nào tôi cũng phải làm thêm giờ."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "term": "出張する",
+    "reading": "しゅっちょうする",
+    "romaji": "shucchou suru",
+    "meaning": "đi công tác [Nhóm 3: 出張します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:work",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "来週どこへ出張するの？",
+      "polite": "来週どちらへ出張しますか？",
+      "reading": "らいしゅうどこへしゅっちょうするの？",
+      "romaji": "raishuu doko e shucchou suru no?",
+      "vietnamese": "Tuần sau bạn đi công tác ở đâu vậy?",
+      "variants": [
+        "raishuu doko e shucchou suru no",
+        "doko e shucchou",
+        "di cong tac o dau"
+      ]
+    },
+    "answer": {
+      "short": "東京へ2、3日出張するよ。",
+      "reading": "とうきょうへに、さんにちしゅっちょうするよ。",
+      "romaji": "toukyou e ni, sannichi shucchou suru yo.",
+      "vietnamese": "Mình đi công tác Tokyo 2, 3 ngày.",
+      "variants": [
+        "toukyou e ni sannichi shucchou suru yo",
+        "toukyou e shucchou",
+        "cong tac tokyo"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "来月アメリカへ出張します。",
+        "vietnamese": "Tháng sau tôi sẽ đi công tác ở Mỹ."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "term": "飲む [薬を ~]",
+    "reading": "のむ [くすりを ~]",
+    "romaji": "nomu",
+    "meaning": "uống (thuốc) [Nhóm 1: 飲みます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:health",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつこの薬を飲むの？",
+      "polite": "いつこの薬を飲みますか？",
+      "reading": "いつこのくすりをのむの？",
+      "romaji": "itsu kono kusuri o nomu no?",
+      "vietnamese": "Khi nào thì uống thuốc này vậy?",
+      "variants": [
+        "itsu kono kusuri o nomu no",
+        "kusuri o nomu",
+        "khi nao uong thuoc"
+      ]
+    },
+    "answer": {
+      "short": "ご飯の後で飲むよ。",
+      "reading": "ごはんのあとでのむよ。",
+      "romaji": "gohan no ato de nomu yo.",
+      "vietnamese": "Uống sau bữa ăn đó.",
+      "variants": [
+        "gohan no ato de nomu yo",
+        "gohan no ato de",
+        "sau bua an"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "2、3日薬を飲んで、ゆっくり休んでください。",
+        "vietnamese": "Hãy uống thuốc trong 2, 3 ngày và nghỉ ngơi thoải mái nhé."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "term": "入る [おふろに ~]",
+    "reading": "はいる [おふろに ~]",
+    "romaji": "hairu",
+    "meaning": "tắm bồn (vào bồn tắm) [Nhóm 1: 入ります]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "何時ごろおふろに入るの？",
+      "polite": "何時ごろおふろに入りますか？",
+      "reading": "なんじごろおふろにはいるの？",
+      "romaji": "nanji goro ofuro ni hairu no?",
+      "vietnamese": "Khoảng mấy giờ bạn tắm bồn vậy?",
+      "variants": [
+        "nanji goro ofuro ni hairu no",
+        "ofuro ni hairu",
+        "may gio tam bon"
+      ]
+    },
+    "answer": {
+      "short": "いつも10時ごろ入るよ。",
+      "reading": "いつもじゅうじごろはいるよ。",
+      "romaji": "itsumo juuji goro hairu yo.",
+      "vietnamese": "Mình thường tắm khoảng 10 giờ.",
+      "variants": [
+        "itsumo juuji goro hairu yo",
+        "juuji goro hairu",
+        "khoang 10 gio"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "熱がありますから、今日はおふろに入らないでください。",
+        "vietnamese": "Vì bị sốt nên hôm nay xin đừng tắm bồn nhé."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "term": "大切[な]",
+    "reading": "たいせつ[な]",
+    "romaji": "taisetsu",
+    "meaning": "quan trọng, quý giá",
+    "level": "N5",
+    "type": "Tính từ -na",
+    "tags": [
+      "topic:description",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "何が一番大切？",
+      "polite": "何が一番大切ですか？",
+      "reading": "なにがいちばんたいせつ？",
+      "romaji": "nani ga ichiban taisetsu?",
+      "vietnamese": "Cái gì là quan trọng nhất?",
+      "variants": [
+        "nani ga ichiban taisetsu",
+        "ichiban taisetsu",
+        "cai gi quan trong nhat"
+      ]
+    },
+    "answer": {
+      "short": "家族と健康が一番大切だよ。",
+      "reading": "かぞくとけんこうがいちばんたいせつだよ。",
+      "romaji": "kazoku to kenkou ga ichiban taisetsu da yo.",
+      "vietnamese": "Gia đình và sức khỏe là quan trọng nhất.",
+      "variants": [
+        "kazoku to kenkou ga ichiban taisetsu da yo",
+        "taisetsu da yo",
+        "gia dinh va suc khoe"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "これは大切な書類ですから、なくさないでください。",
+        "vietnamese": "Đây là tài liệu quan trọng nên xin đừng làm mất."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "term": "大丈夫[な]",
+    "reading": "だいじょうぶ[な]",
+    "romaji": "daijoubu",
+    "meaning": "không sao, không có vấn đề gì",
+    "level": "N5",
+    "type": "Tính từ -na",
+    "tags": [
+      "topic:conversation",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "体の調子はどう？",
+      "polite": "お体の調子はいかがですか？",
+      "reading": "からだのちょうしはどう？",
+      "romaji": "karada no choushi wa dou?",
+      "vietnamese": "Sức khỏe bạn thế nào rồi?",
+      "variants": [
+        "karada no choushi wa dou",
+        "choushi wa dou",
+        "suc khoe the nao"
+      ]
+    },
+    "answer": {
+      "short": "もう大丈夫だよ、ありがとう！",
+      "reading": "もうだいじょうぶだよ、ありがとう！",
+      "romaji": "mou daijoubu da yo, arigatou!",
+      "vietnamese": "Mình ổn rồi, cảm ơn nhé!",
+      "variants": [
+        "mou daijoubu da yo arigatou",
+        "daijoubu da yo",
+        "on roi"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "明日の試験は大丈夫ですか。",
+        "vietnamese": "Kỳ thi ngày mai ổn chứ?"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "term": "危ない",
+    "reading": "あぶない",
+    "romaji": "abunai",
+    "meaning": "nguy hiểm",
+    "level": "N5",
+    "type": "Tính từ -i",
+    "tags": [
+      "topic:description",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どうしてこの道を通らないの？",
+      "polite": "どうしてこの道を通りませんか？",
+      "reading": "どうしてこのみちをとおらないの？",
+      "romaji": "doushite kono michi o tooranai no?",
+      "vietnamese": "Tại sao lại không đi con đường này vậy?",
+      "variants": [
+        "doushite kono michi o tooranai no",
+        "doushite tooranai",
+        "tai sao khong di duong nay"
+      ]
+    },
+    "answer": {
+      "short": "暗くて危ないからだよ。",
+      "reading": "くらくてあぶないからだよ。",
+      "romaji": "kurakute abunai kara da yo.",
+      "vietnamese": "Vì tối và nguy hiểm lắm.",
+      "variants": [
+        "kurakute abunai kara da yo",
+        "abunai kara",
+        "vi nguy hiem"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "危ないですから、機械に触らないでください。",
+        "vietnamese": "Nguy hiểm lắm, xin đừng chạm vào máy."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "term": "問題",
+    "reading": "もんだい",
+    "romaji": "mondai",
+    "meaning": "vấn đề",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:study",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どの問題が難しかった？",
+      "polite": "どの問題が難しかったですか？",
+      "reading": "どのもんだいがむずかしかった？",
+      "romaji": "dono mondai ga muzukashikatta?",
+      "vietnamese": "Câu hỏi (vấn đề) nào khó vậy?",
+      "variants": [
+        "dono mondai ga muzukashikatta",
+        "dono mondai",
+        "cau nao kho"
+      ]
+    },
+    "answer": {
+      "short": "3番の問題が難しかったよ。",
+      "reading": "さんばんのもんだいがむずかしかったよ。",
+      "romaji": "sanban no mondai ga muzukashikatta yo.",
+      "vietnamese": "Câu số 3 khó lắm.",
+      "variants": [
+        "sanban no mondai ga muzukashikatta yo",
+        "sanban no mondai",
+        "cau so 3"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "問題を読んで、答えを書いてください。",
+        "vietnamese": "Hãy đọc câu hỏi rồi viết câu trả lời."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "term": "答え",
+    "reading": "こたえ",
+    "romaji": "kotae",
+    "meaning": "câu trả lời",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:study",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこに答えを書くの？",
+      "polite": "どこに答えを書きますか？",
+      "reading": "どこにこたえをかくの？",
+      "romaji": "doko ni kotae o kaku no?",
+      "vietnamese": "Viết câu trả lời ở đâu vậy?",
+      "variants": [
+        "doko ni kotae o kaku no",
+        "kotae o kaku",
+        "viet cau tra loi o dau"
+      ]
+    },
+    "answer": {
+      "short": "この紙に書いてね。",
+      "reading": "このかみにかいてね。",
+      "romaji": "kono kami ni kaite ne.",
+      "vietnamese": "Viết vào tờ giấy này nhé.",
+      "variants": [
+        "kono kami ni kaite ne",
+        "kami ni kaite",
+        "vao to giay nay"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "ここに答えを書かないでください。",
+        "vietnamese": "Xin đừng viết câu trả lời vào đây."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "term": "禁煙",
+    "reading": "きんえん",
+    "romaji": "kinen",
+    "meaning": "cấm hút thuốc",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:sign",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "あの漢字はどういう意味？",
+      "polite": "あの漢字はどういう意味ですか？",
+      "reading": "あのかんじはどういういみ？",
+      "romaji": "ano kanji wa dou iu imi?",
+      "vietnamese": "Chữ Hán kia có nghĩa là gì vậy?",
+      "variants": [
+        "ano kanji wa dou iu imi",
+        "dou iu imi",
+        "nghia la gi"
+      ]
+    },
+    "answer": {
+      "short": "「禁煙」だよ、たばこを吸ってはいけないんだ。",
+      "reading": "「きんえん」だよ、たばこをすってはいけないんだ。",
+      "romaji": "'kinen' da yo, tabako o sutte wa ikenai n da.",
+      "vietnamese": "Là \"Cấm hút thuốc\" đấy, không được hút thuốc đâu.",
+      "variants": [
+        "kinen da yo tabako o sutte wa ikenai n da",
+        "kinen da yo",
+        "cam hut thuoc"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "このレストランは全部禁煙です。",
+        "vietnamese": "Nhà hàng này cấm hút thuốc toàn bộ."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "term": "[健康]保険証",
+    "reading": "[けんこう]ほけんしょう",
+    "romaji": "hokenshou",
+    "meaning": "thẻ bảo hiểm [y tế]",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "病院へ行くとき、何を持って行くの？",
+      "polite": "病院へ行くとき、何を持って行きますか？",
+      "reading": "びょういんへいくとき、なにをもっていくの？",
+      "romaji": "byouin e iku toki, nani o motte iku no?",
+      "vietnamese": "Khi đi bệnh viện thì mang theo gì vậy?",
+      "variants": [
+        "byouin e iku toki nani o motte iku no",
+        "nani o motte iku",
+        "mang gi di benh vien"
+      ]
+    },
+    "answer": {
+      "short": "健康保険証を持って行くよ。",
+      "reading": "けんこうほけんしょうをもっていくよ。",
+      "romaji": "kenkou hokenshou o motte iku yo.",
+      "vietnamese": "Mang theo thẻ bảo hiểm y tế đấy.",
+      "variants": [
+        "kenkou hokenshou o motte iku yo",
+        "hokenshou o motte iku",
+        "the bao hiem y te"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "病院へ行くとき、保険証を忘れないでください。",
+        "vietnamese": "Khi đi bệnh viện xin đừng quên mang thẻ bảo hiểm."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "term": "かぜ",
+    "reading": "かぜ",
+    "romaji": "kaze",
+    "meaning": "cảm, cúm",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どうして会社を休んだの？",
+      "polite": "どうして会社を休みましたか？",
+      "reading": "どうしてかいしゃをやすんだの？",
+      "romaji": "doushite kaisha o yasunda no?",
+      "vietnamese": "Tại sao bạn lại nghỉ làm ở công ty vậy?",
+      "variants": [
+        "doushite kaisha o yasunda no",
+        "doushite yasunda",
+        "sao nghi lam"
+      ]
+    },
+    "answer": {
+      "short": "かぜを引いたからなんだ。",
+      "reading": "かぜをひいたからなんだ。",
+      "romaji": "kaze o hiita kara nanda.",
+      "vietnamese": "Tại mình bị cảm cúm đấy.",
+      "variants": [
+        "kaze o hiita kara nanda",
+        "kaze o hiita",
+        "bi cam cum"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "かぜですから、早く帰って寝ます。",
+        "vietnamese": "Vì bị cảm nên tôi về sớm đi ngủ."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "term": "熱",
+    "reading": "ねつ",
+    "romaji": "netsu",
+    "meaning": "sốt",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "熱はどのくらいあるの？",
+      "polite": "熱はどのくらいありますか？",
+      "reading": "ねつはどのくらいあるの？",
+      "romaji": "netsu wa dono kurai aru no?",
+      "vietnamese": "Bạn sốt khoảng bao nhiêu độ vậy?",
+      "variants": [
+        "netsu wa dono kurai aru no",
+        "netsu wa dono kurai",
+        "sot bao nhieu do"
+      ]
+    },
+    "answer": {
+      "short": "38度くらいあるよ。",
+      "reading": "さんじゅうはちどくらいあるよ。",
+      "romaji": "sanjuuhachido kurai aru yo.",
+      "vietnamese": "Sốt khoảng 38 độ đấy.",
+      "variants": [
+        "sanjuuhachido kurai aru yo",
+        "sanjuuhachido",
+        "38 do"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "熱がありますから、出かけないでください。",
+        "vietnamese": "Vì đang sốt nên xin đừng đi ra ngoài."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "term": "病気",
+    "reading": "びょうき",
+    "romaji": "byouki",
+    "meaning": "ốm, bệnh",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "病気のとき、どうするの？",
+      "polite": "病気のとき、どうしますか？",
+      "reading": "びょうきのとき、どうするの？",
+      "romaji": "byouki no toki, dou suru no?",
+      "vietnamese": "Khi bị ốm thì bạn làm thế nào?",
+      "variants": [
+        "byouki no toki dou suru no",
+        "dou suru",
+        "khi om lam gi"
+      ]
+    },
+    "answer": {
+      "short": "病院へ行って薬をもらうよ。",
+      "reading": "びょういんへいってくすりをもらうよ。",
+      "romaji": "byouin e itte kusuri o morau yo.",
+      "vietnamese": "Mình đi bệnh viện rồi lấy thuốc.",
+      "variants": [
+        "byouin e itte kusuri o morau yo",
+        "byouin e itte",
+        "di benh vien"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "父は病気で入院しています。",
+        "vietnamese": "Bố tôi đang nằm viện vì bị bệnh."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "term": "薬",
+    "reading": "くすり",
+    "romaji": "kusuri",
+    "meaning": "thuốc",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこで薬をもらうの？",
+      "polite": "どこで薬をもらいますか？",
+      "reading": "どこでくすりをもらうの？",
+      "romaji": "doko de kusuri o morau no?",
+      "vietnamese": "Lấy thuốc ở đâu vậy?",
+      "variants": [
+        "doko de kusuri o morau no",
+        "kusuri o morau",
+        "lay thuoc o dau"
+      ]
+    },
+    "answer": {
+      "short": "病院の隣の薬局でもらうよ。",
+      "reading": "びょういんのとなりのやっきょくでもらうよ。",
+      "romaji": "byouin no tonari no yakkyoku de morau yo.",
+      "vietnamese": "Lấy ở hiệu thuốc bên cạnh bệnh viện đó.",
+      "variants": [
+        "byouin no tonari no yakkyoku de morau yo",
+        "yakkyoku de morau",
+        "o hieu thuoc"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "毎日3回この薬を飲まなければなりません。",
+        "vietnamese": "Mỗi ngày tôi phải uống thuốc này 3 lần."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "term": "[お]ふろ",
+    "reading": "[お]ふろ",
+    "romaji": "ofuro",
+    "meaning": "bồn tắm",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:daily_life",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "毎日いつおふろに入るの？",
+      "polite": "毎日いつおふろに入りますか？",
+      "reading": "まいにちいつおふろにはいるの？",
+      "romaji": "mainichi itsu ofuro ni hairu no?",
+      "vietnamese": "Mỗi ngày khi nào bạn tắm bồn vậy?",
+      "variants": [
+        "mainichi itsu ofuro ni hairu no",
+        "ofuro ni hairu",
+        "khi nao tam bon"
+      ]
+    },
+    "answer": {
+      "short": "寝る前に入るよ。",
+      "reading": "ねるまえにはいるよ。",
+      "romaji": "neru mae ni hairu yo.",
+      "vietnamese": "Mình tắm trước khi đi ngủ.",
+      "variants": [
+        "neru mae ni hairu yo",
+        "neru mae ni",
+        "truoc khi ngu"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "おふろに入って、早く寝ました。",
+        "vietnamese": "Tôi đã tắm bồn rồi đi ngủ sớm."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "term": "上着",
+    "reading": "うわぎ",
+    "romaji": "uwagi",
+    "meaning": "áo khoác",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:clothes",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "部屋が暑いから何を脱ぐ？",
+      "polite": "部屋が暑いから何を脱ぎますか？",
+      "reading": "へやがあついからなにをぬぐ？",
+      "romaji": "heya ga atsui kara nani o nugu?",
+      "vietnamese": "Phòng nóng quá nên cởi cái gì ra?",
+      "variants": [
+        "heya ga atsui kara nani o nugu",
+        "nani o nugu",
+        "coi cai gi"
+      ]
+    },
+    "answer": {
+      "short": "上着を脱ごうかな。",
+      "reading": "うわぎをぬごうかな。",
+      "romaji": "uwagi o nugou kana.",
+      "vietnamese": "Chắc cởi áo khoác ra đây.",
+      "variants": [
+        "uwagi o nugou kana",
+        "uwagi o nugu",
+        "coi ao khoac"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "暑いですね。上着を脱いでもいいですよ。",
+        "vietnamese": "Nóng quá nhỉ. Bạn cởi áo khoác ra cũng được đấy."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "term": "下着",
+    "reading": "したぎ",
+    "romaji": "shitagi",
+    "meaning": "quần áo lót",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:clothes",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "デパートの何階で下着を売っているの？",
+      "polite": "デパートの何階で下着を売っていますか？",
+      "reading": "でぱーとのなんがいでしたぎをうっているの？",
+      "romaji": "depaato no nangai de shitagi o utte iru no?",
+      "vietnamese": "Quần áo lót bán ở tầng mấy của trung tâm thương mại vậy?",
+      "variants": [
+        "depaato no nangai de shitagi o utte iru no",
+        "nangai de shitagi",
+        "ban o tang may"
+      ]
+    },
+    "answer": {
+      "short": "4階で売っているよ。",
+      "reading": "よんかいでうっているよ。",
+      "romaji": "yonkai de utte iru yo.",
+      "vietnamese": "Bán ở tầng 4 đó.",
+      "variants": [
+        "yonkai de utte iru yo",
+        "yonkai",
+        "tang 4"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "旅行のために新しい下着を買いました。",
+        "vietnamese": "Tôi đã mua quần áo lót mới để đi du lịch."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "term": "先生",
+    "reading": "せんせい",
+    "romaji": "sensei",
+    "meaning": "bác sĩ (cách gọi bác sĩ)",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:health",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "病院の先生は何と言った？",
+      "polite": "病院の先生は何とおっしゃいましたか？",
+      "reading": "びょういんのせんせいはなんといった？",
+      "romaji": "byouin no sensei wa nan to itta?",
+      "vietnamese": "Bác sĩ ở bệnh viện nói gì vậy?",
+      "variants": [
+        "byouin no sensei wa nan to itta",
+        "sensei wa nan to itta",
+        "bac si noi gi"
+      ]
+    },
+    "answer": {
+      "short": "2、3日休んでくださいと言ったよ。",
+      "reading": "に、さんにちやすんでくださいといったよ。",
+      "romaji": "ni, sannichi yasunde kudasai to itta yo.",
+      "vietnamese": "Bác sĩ dặn nghỉ ngơi 2, 3 ngày.",
+      "variants": [
+        "ni sannichi yasunde kudasai to itta yo",
+        "yasunde kudasai",
+        "nghi ngoi 2 3 ngay"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "先生、のどが痛くて、熱もあります。",
+        "vietnamese": "Thưa bác sĩ, tôi bị đau họng và còn bị sốt nữa."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "term": "２、３日",
+    "reading": "に、さんにち",
+    "romaji": "ni, sannichi",
+    "meaning": "vài ngày",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:time",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どのくらい出張するの？",
+      "polite": "どのくらい出張しますか？",
+      "reading": "どのくらいしゅっちょうするの？",
+      "romaji": "dono kurai shucchou suru no?",
+      "vietnamese": "Bạn đi công tác khoảng bao lâu vậy?",
+      "variants": [
+        "dono kurai shucchou suru no",
+        "dono kurai",
+        "bao lau"
+      ]
+    },
+    "answer": {
+      "short": "2、3日大阪へ行くよ。",
+      "reading": "に、さんにちおおさかへいくよ。",
+      "romaji": "ni, sannichi oosaka e iku yo.",
+      "vietnamese": "Mình đi Osaka vài ngày.",
+      "variants": [
+        "ni sannichi oosaka e iku yo",
+        "ni sannichi",
+        "vai ngay"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "2、3日お酒を飲まないでください。",
+        "vietnamese": "Xin đừng uống rượu trong 2, 3 ngày."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "term": "２、３～",
+    "reading": "に、さん～",
+    "romaji": "ni, san~",
+    "meaning": "vài ~ (\"~\" là hậu tố chỉ cách đếm)",
+    "level": "N5",
+    "type": "Lượng từ",
+    "tags": [
+      "topic:number",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "リンゴをいくつ買ったの？",
+      "polite": "リンゴをいくつ買いましたか？",
+      "reading": "りんごをいくつかったの？",
+      "romaji": "ringo o ikutsu katta no?",
+      "vietnamese": "Bạn mua mấy quả táo vậy?",
+      "variants": [
+        "ringo o ikutsu katta no",
+        "ikutsu katta",
+        "mua may qua"
+      ]
+    },
+    "answer": {
+      "short": "2、3個買ったよ。",
+      "reading": "に、さんこかったよ。",
+      "romaji": "ni, sanko katta yo.",
+      "vietnamese": "Mình mua vài quả.",
+      "variants": [
+        "ni sanko katta yo",
+        "ni sanko",
+        "mua vai qua"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "机の上に本が2、3冊あります。",
+        "vietnamese": "Trên bàn có vài cuốn sách."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "term": "～までに",
+    "reading": "～までに",
+    "romaji": "~made ni",
+    "meaning": "trước ~ (chỉ thời hạn)",
+    "level": "N5",
+    "type": "Trợ từ",
+    "tags": [
+      "topic:time",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "何時までに帰らなければならないの？",
+      "polite": "何時までに帰らなければなりませんか？",
+      "reading": "なんじまでにかえらなければならないの？",
+      "romaji": "nanji made ni kaeranakereba naranai no?",
+      "vietnamese": "Bạn phải về trước mấy giờ vậy?",
+      "variants": [
+        "nanji made ni kaeranakereba naranai no",
+        "nanji made ni",
+        "truoc may gio"
+      ]
+    },
+    "answer": {
+      "short": "6時までに帰らなければならないんだ。",
+      "reading": "ろくじまでにかえらなければならないんだ。",
+      "romaji": "rokuji made ni kaeranakereba naranai n da.",
+      "vietnamese": "Mình phải về trước 6 giờ.",
+      "variants": [
+        "rokuji made ni kaeranakereba naranai n da",
+        "rokuji made ni",
+        "truoc 6 gio"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "土曜日までにこの本を返さなければなりません。",
+        "vietnamese": "Tôi phải trả cuốn sách này trước thứ Bảy."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "term": "ですから",
+    "reading": "ですから",
+    "romaji": "desukara",
+    "meaning": "vì thế, vì vậy, do đó",
+    "level": "N5",
+    "type": "Liên từ",
+    "tags": [
+      "topic:grammar",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "どうして今日は早く帰るの？",
+      "polite": "どうして今日は早く帰りますか？",
+      "reading": "どうしてきょうははやくかえるの？",
+      "romaji": "doushite kyou wa hayaku kaeru no?",
+      "vietnamese": "Tại sao hôm nay bạn lại về sớm vậy?",
+      "variants": [
+        "doushite kyou wa hayaku kaeru no",
+        "hayaku kaeru",
+        "sao ve som"
+      ]
+    },
+    "answer": {
+      "short": "今日は子供の誕生日です。ですから早く帰ります。",
+      "polite": "今日は子供の誕生日です。ですから早く帰ります。",
+      "reading": "きょうはこどものたんじょうびです。ですから はやくかえります。",
+      "romaji": "kyou wa kodomo no tanjoubi desu. desukara hayaku kaerimasu.",
+      "vietnamese": "Hôm nay là sinh nhật con tôi. Vì vậy tôi về sớm.",
+      "variants": [
+        "kyou wa kodomo no tanjoubi desu desukara hayaku kaerimasu",
+        "desukara hayaku kaerimasu",
+        "vi vay ve som"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "明日は会議があります。ですから、今日中に資料を作らなければなりません。",
+        "vietnamese": "Ngày mai có cuộc họp. Vì thế, hôm nay tôi phải làm xong tài liệu."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "term": "どうしましたか",
+    "reading": "どうしましたか",
+    "romaji": "dou shimashita ka",
+    "meaning": "Có vấn đề gì? / Anh/Chị bị làm sao? (cách bác sĩ hỏi bệnh nhân)",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:health",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "どうしましたか。",
+      "polite": "どうしましたか。",
+      "reading": "どうしましたか。",
+      "romaji": "dou shimashita ka.",
+      "vietnamese": "Anh/Chị bị làm sao vậy?",
+      "variants": [
+        "dou shimashita ka",
+        "bi lam sao",
+        "co van de gi"
+      ]
+    },
+    "answer": {
+      "short": "きのうからのどが痛くて、熱もあります。",
+      "reading": "きのうからのどがいたくて、ねつもあります。",
+      "romaji": "kinou kara nodo ga itakute, netsu mo arimasu.",
+      "vietnamese": "Từ hôm qua tôi bị đau họng và cũng bị sốt nữa.",
+      "variants": [
+        "kinou kara nodo ga itakute netsu mo arimasu",
+        "nodo ga itakute",
+        "dau hong va sot"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "「どうしましたか。」「おなかが痛いんです。」",
+        "vietnamese": "\"Anh bị làm sao vậy?\" \"Tôi bị đau bụng ạ.\""
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "term": "[～が]痛いです",
+    "reading": "[～が]いたいです",
+    "romaji": "itai desu",
+    "meaning": "Tôi bị đau [～].",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:health",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "どこが痛いですか。",
+      "polite": "どちらが痛いですか。",
+      "reading": "どこがいたいですか。",
+      "romaji": "doko ga itai desu ka.",
+      "vietnamese": "Bạn bị đau ở đâu vậy?",
+      "variants": [
+        "doko ga itai desu ka",
+        "doko ga itai",
+        "dau o dau"
+      ]
+    },
+    "answer": {
+      "short": "頭が痛いです。",
+      "reading": "あたまがいたいです。",
+      "romaji": "atama ga itai desu.",
+      "vietnamese": "Tôi bị đau đầu ạ.",
+      "variants": [
+        "atama ga itai desu",
+        "atama ga itai",
+        "dau dau"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "歯が痛いですから、歯医者へ行きます。",
+        "vietnamese": "Vì bị đau răng nên tôi đi nha sĩ."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "term": "のど",
+    "reading": "のど",
+    "romaji": "nodo",
+    "meaning": "họng",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:body",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこが痛いの？",
+      "polite": "どちらが痛いですか？",
+      "reading": "どこがいたいの？",
+      "romaji": "doko ga itai no?",
+      "vietnamese": "Bạn bị đau ở đâu vậy?",
+      "variants": [
+        "doko ga itai no",
+        "doko ga itai",
+        "dau o dau"
+      ]
+    },
+    "answer": {
+      "short": "のどがちょっと痛いんだ。",
+      "reading": "のどがちょっといたいんだ。",
+      "romaji": "nodo ga chotto itai n da.",
+      "vietnamese": "Mình hơi đau họng một chút.",
+      "variants": [
+        "nodo ga chotto itai n da",
+        "nodo ga itai",
+        "dau hong"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "のどが渇きましたから、水を飲みます。",
+        "vietnamese": "Vì khát nước (khô họng) nên tôi uống nước."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "term": "お大事に",
+    "reading": "おだいじに",
+    "romaji": "odaijini",
+    "meaning": "Anh/Chị nhớ giữ gìn sức khỏe. (câu nói với người bị ốm hoặc bị bệnh)",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:conversation",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "病気の友達に何と言えばいい？",
+      "polite": "病気の方に何と言えばいいですか？",
+      "reading": "びょうきのともだちになんといえばいい？",
+      "romaji": "byouki no tomodachi ni nan to ieba ii?",
+      "vietnamese": "Nên nói gì với người bạn đang bị ốm vậy?",
+      "variants": [
+        "byouki no tomodachi ni nan to ieba ii",
+        "nan to ieba ii",
+        "noi gi voi nguoi om"
+      ]
+    },
+    "answer": {
+      "short": "「お大事に」と言えばいいよ。",
+      "reading": "「おだいじに」といえばいいよ。",
+      "romaji": "'odaijini' to ieba ii yo.",
+      "vietnamese": "Nói là \"Chúc mau khỏe / Giữ gìn sức khỏe nhé\" là được.",
+      "variants": [
+        "odaijini to ieba ii yo",
+        "odaijini",
+        "giu gin suc khoe"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "「今日は早く帰って休んでください。お大事に。」「ありがとうございます。」",
+        "vietnamese": "\"Hôm nay anh hãy về sớm nghỉ ngơi đi. Nhớ giữ gìn sức khỏe nhé.\" \"Cảm ơn anh.\""
+      }
+    ]
+  }
+]

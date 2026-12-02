@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chia thể Động từ (ます・~u・ない・て)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/chia_dong_tu.css">
+</head>
+
+<body class="min-h-screen antialiased">
+  <div id="app" class="max-w-4xl mx-auto px-4 sm:px-6 py-4 sm:py-6 flex flex-col gap-4">
+    <header class="card-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-col gap-0.5">
+        <h1 class="text-lg sm:text-xl font-bold tracking-tight" style="color: var(--fg)">Chia thể Động từ (ます・~u・ない・て)
+        </h1>
+        <p class="text-xs sm:text-sm tabular-nums" style="color: var(--muted-fg)">{{ filteredVerbs.length }} động từ •
+          VOICEVOX GPU</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <select v-model="lessonFilter" aria-label="Lọc theo bài"
+          class="ctrl-border min-h-[44px] px-3 rounded-xl text-base sm:text-sm font-medium cursor-pointer">
+          <option value="all">Tất cả bài (4–17)</option>
+          <option v-for="l in lessons" :key="l" :value="l">Bài {{ l }}</option>
+        </select>
+        <select v-model="groupFilter" aria-label="Lọc theo nhóm"
+          class="ctrl-border min-h-[44px] px-3 rounded-xl text-base sm:text-sm font-medium cursor-pointer">
+          <option value="all">Mọi nhóm</option>
+          <option :value="1">Nhóm I</option>
+          <option :value="2">Nhóm II</option>
+          <option :value="3">Nhóm III</option>
+        </select>
+        <div class="flex items-center gap-2">
+          <button type="button" @click="mode = 'drill'"
+            class="btn-focus min-h-[44px] px-3.5 rounded-xl text-sm font-semibold cursor-pointer border"
+            :style="mode === 'drill' ? 'background: var(--accent-bg); color: var(--accent-fg); border-color: var(--primary)' : 'background: var(--card); color: var(--fg); border-color: var(--input-border)'">Luyện
+            gõ</button>
+          <button type="button" @click="mode = 'table'"
+            class="btn-focus min-h-[44px] px-3.5 rounded-xl text-sm font-semibold cursor-pointer border"
+            :style="mode === 'table' ? 'background: var(--accent-bg); color: var(--accent-fg); border-color: var(--primary)' : 'background: var(--card); color: var(--fg); border-color: var(--input-border)'">Bảng
+            tra cứu</button>
+        </div>
+      </div>
+    </header>
+
+    <main v-if="mode === 'drill' && current" class="card-surface rounded-2xl p-5 sm:p-6 flex flex-col gap-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b" style="border-color: var(--border)">
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="sel-source" class="text-xs font-bold uppercase tracking-wide" style="color: var(--muted-fg)">Thể
+            gốc:</label>
+          <select id="sel-source" v-model="sourceForm" @change="onSourceChange"
+            class="ctrl-border min-h-[44px] px-3 rounded-xl text-base sm:text-sm font-semibold cursor-pointer">
+            <option v-for="f in allForms" :key="f.key" :value="f.key">{{ f.label }}</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold uppercase tracking-wide" style="color: var(--muted-fg)">Chia sang:</span>
+          <button v-for="f in availableTargets" :key="f.key" type="button" @click="toggleTarget(f.key)"
+            :aria-pressed="targetKeys.includes(f.key)"
+            class="btn-focus min-h-[44px] px-3.5 rounded-xl text-sm font-semibold border cursor-pointer font-jp"
+            :style="targetKeys.includes(f.key) ? 'background: var(--accent-bg); color: var(--accent-fg); border-color: var(--primary)' : 'background: var(--card); color: var(--muted-fg); border-color: var(--input-border)'">
+            {{ f.short }}
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="flex flex-col gap-1.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 text-xs font-bold rounded-lg"
+              style="background: var(--accent-bg); color: var(--accent-fg)">Nhóm {{ current.group }}</span>
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-lg"
+              style="background: var(--muted); color: var(--fg)">Bài {{ current.lesson }}</span>
+            <span class="text-xs font-semibold font-mono tabular-nums" style="color: var(--muted-fg)">{{ index + 1 }} /
+              {{ filteredVerbs.length }}</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight" style="color: var(--fg)">{{ current.meaning }}
+          </h2>
+          <div class="flex items-center gap-2 min-h-[44px]">
+            <p class="text-sm font-jp" style="color: var(--muted-fg)">{{ sourceMeta.label }}: <b
+                style="color: var(--fg)">{{ current[sourceMeta.kanjiKey] }}</b> ({{ current[sourceMeta.kanaKey] }})</p>
+            <button type="button" @click="speak(current[sourceMeta.kanaKey])" :aria-label="'Nghe ' + sourceMeta.label"
+              class="btn-focus min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border cursor-pointer shrink-0"
+              style="background: var(--muted); color: var(--fg); border-color: var(--input-border)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button type="button" @click="playChain(current)" :disabled="isPlaying"
+          class="btn-focus min-h-[44px] px-4 rounded-xl text-sm font-semibold inline-flex items-center gap-2 shrink-0 cursor-pointer border"
+          style="background: var(--muted); color: var(--fg); border-color: var(--input-border)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+          <span>{{ isPlaying ? 'Đang phát...' : `Phát ${activeFields.length} thể` }}</span>
+        </button>
+      </div>
+
+      <form @submit.prevent="checkAnswers" class="grid grid-cols-1 gap-4"
+        :class="activeFields.length === 1 ? 'sm:grid-cols-1 sm:max-w-md' : (activeFields.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3')">
+        <div v-for="(f, idx) in activeFields" :key="f.key" class="flex flex-col gap-2">
+          <div class="flex items-center justify-between gap-2 min-h-[44px]">
+            <label :for="'inp-' + f.key" class="text-sm font-bold inline-flex items-center gap-2"
+              style="color: var(--fg)">
+              <span
+                class="w-7 h-7 rounded-full inline-flex items-center justify-center text-sm font-extrabold tabular-nums shrink-0"
+                style="background: var(--accent-bg); color: var(--accent-fg); border: 1.5px solid var(--primary)">{{ idx
+                + 1 }}</span>
+              <span>{{ f.label }}</span>
+            </label>
+            <button type="button" @click="speak(current[f.kanaKey])" :aria-label="'Nghe ' + f.label"
+              class="btn-focus min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border cursor-pointer"
+              style="background: var(--muted); color: var(--fg); border-color: var(--input-border)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              </svg>
+            </button>
+          </div>
+          <input :id="'inp-' + f.key" :name="f.key" v-model="inputs[f.key]" @input="onInput(f.key)"
+            @keydown.enter="onEnter($event)" autocorrect="off" autocapitalize="none" spellcheck="false"
+            autocomplete="off" placeholder="gõ romaji / kana..."
+            :aria-invalid="statuses[f.key] === 'wrong' ? 'true' : 'false'" :class="inputBorder(statuses[f.key])"
+            class="ctrl-border w-full min-h-[48px] px-3.5 py-2.5 rounded-xl font-jp text-base">
+        </div>
+
+        <div class="sm:col-span-full flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="submit"
+              class="btn-focus min-h-[44px] px-5 rounded-xl text-sm font-bold text-white cursor-pointer"
+              style="background: var(--primary)">Kiểm tra (Enter)</button>
+            <button type="button" @click="revealAnswer"
+              class="btn-focus min-h-[44px] px-4 rounded-xl text-sm font-semibold border cursor-pointer"
+              style="background: var(--card); color: var(--fg); border-color: var(--input-border)">Xem đáp án</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" @click="prevCard"
+              class="btn-focus min-h-[44px] px-4 rounded-xl text-sm font-semibold border cursor-pointer"
+              style="background: var(--card); color: var(--fg); border-color: var(--input-border)">← Trước (-)</button>
+            <button type="button" @click="nextCard"
+              class="btn-focus min-h-[44px] px-4 rounded-xl text-sm font-semibold border cursor-pointer"
+              style="background: var(--card); color: var(--fg); border-color: var(--input-border)">Tiếp (=) →</button>
+          </div>
+        </div>
+      </form>
+
+      <div v-if="revealed" role="status" class="rounded-xl p-4 text-sm flex flex-col gap-2 border"
+        style="background: var(--muted); border-color: var(--border)">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 font-jp">
+          <div v-for="f in allForms" :key="f.key"><span class="font-bold">{{ f.short }}:</span> <b>{{
+              current[f.kanjiKey] }}</b> ({{ current[f.kanaKey] }})</div>
+        </div>
+        <div class="text-xs sm:text-sm pt-2 border-t" style="color: var(--muted-fg); border-color: var(--border)">
+          <b style="color: var(--fg)">Quy tắc:</b> {{ current.nai_rule }} • {{ current.rule }}
+        </div>
+      </div>
+    </main>
+
+    <section v-else-if="mode === 'table'" class="card-surface rounded-2xl p-4 sm:p-5 flex flex-col gap-3">
+      <search>
+        <input v-model="search" type="search" placeholder="Tìm động từ (nghĩa, kana, romaji)..."
+          aria-label="Tìm động từ" class="ctrl-border w-full min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-xl">
+      </search>
+      <div tabindex="0" role="region" aria-label="Bảng chia 4 thể động từ" class="table-wrapper rounded-xl border"
+        style="border-color: var(--border)">
+        <table class="w-full text-left text-sm border-collapse">
+          <thead>
+            <tr class="border-b" style="border-color: var(--border)">
+              <th class="py-2.5 px-3">Bài / Nhóm</th>
+              <th class="py-2.5 px-3">Nghĩa</th>
+              <th v-for="f in allForms" :key="f.key" class="py-2.5 px-3">{{ f.short }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="v in tableRows" :key="v.global_id" class="border-b" style="border-color: var(--border)">
+              <td class="py-2.5 px-3 whitespace-nowrap tabular-nums" style="color: var(--muted-fg)">B{{ v.lesson }} •
+                N{{ v.group }}</td>
+              <td class="py-2.5 px-3 font-medium">{{ v.meaning }}</td>
+              <td v-for="f in allForms" :key="f.key" class="py-2.5 px-3 font-jp">
+                <button type="button" @click="speak(v[f.kanaKey])"
+                  class="btn-focus min-h-[36px] inline-flex items-center gap-1.5 cursor-pointer hover:underline">
+                  <span>{{ v[f.kanjiKey] }}</span> <span style="color: var(--muted-fg)">({{ v[f.kanaKey] }})</span>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="/js/chia_dong_tu.js"></script>
+</body>
+
+</html>

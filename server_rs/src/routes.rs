@@ -109,6 +109,10 @@ pub fn handle_request(req: Request, vv: Arc<VoicevoxManager>) {
             vv.ensure_started_async();
             serve_static(req, "/index.html", &vv.base_dir);
         }
+        "/chia" | "/chia-dong-tu" | "/chia_dong_tu.html" => {
+            vv.ensure_started_async();
+            serve_static(req, "/chia_dong_tu.html", &vv.base_dir);
+        }
         "/tu_vung" | "/tu-vung" | "/tuvung" | "/tu_vung.html" | "/t%E1%BB%AB%20v%E1%BB%B1ng.html" => send_redirect(req, "/", raw_query),
         "/the_te" | "/the-te" | "/thete" | "/luyen_the_te.html" => send_redirect(req, "/pages/luyen_the_te.html", raw_query),
         "/chia_the" | "/chia-the" => send_redirect(req, "/pages/chia_the.html", raw_query),
