@@ -1,5 +1,5 @@
 import { ref, computed } from './vue_exports.js';
-import { hiraToKata, stripBrackets } from './text_utils.js';
+import { stripBrackets } from './text_utils.js';
 import { createSpeakerState, getSpeakerIcon } from './speaker_store.js';
 
 export const API_BASE = window.location.origin.startsWith('http')
@@ -20,6 +20,7 @@ export function createAudioTts({ allCards, activeList, currentIndex, currentLess
   const edgeSyncMsg = ref('VOICEVOX GPU Streaming (RAM Cache)');
   const edgeUpdatedCount = ref(0);
   let activeAudio = null;
+  let activeResolve = null;
 
   function updateAudioPaths() {
     const speakerId = spk.selectedSpeakerId.value || 3;
@@ -40,48 +41,26 @@ export function createAudioTts({ allCards, activeList, currentIndex, currentLess
     setActiveAudio: (a) => { activeAudio = a; },
   });
 
-  const edgeIcon = computed(() => (spk.selectedVoice.value === 'voicevox' ? getSpeakerIcon(spk.selectedSpeakerName.value) : (spk.selectedVoice.value === 'webspeech' ? '🌐' : '⚡')));
-  const edgeStatusText = computed(() => {
-    if (spk.selectedVoice.value === 'voicevox') return `${spk.selectedSpeakerName.value} (${spk.selectedSpeakerStyle.value}) - GPU Stream trực tiếp (RTX 3060)`;
-    if (spk.selectedVoice.value === 'edge') return 'Edge-TTS (Stream trực tiếp)';
-    return spk.selectedVoice.value === 'webspeech' ? 'Web Speech (Trình duyệt)' : 'GPU Stream trực tiếp';
-  });
+  const edgeIcon = computed(() => getSpeakerIcon(spk.selectedSpeakerName.value));
+  const edgeStatusText = computed(() => `${spk.selectedSpeakerName.value} (${spk.selectedSpeakerStyle.value}) - VOICEVOX GPU Stream`);
   const edgeBadgeClass = computed(() => {
     if (edgeStatus.value === 'syncing') return 'bg-amber-50 text-amber-700 border-amber-200 animate-pulse';
-    if (spk.selectedVoice.value === 'voicevox') {
-      if (spk.selectedSpeakerName.value.includes('ずんだもん')) return 'bg-emerald-50 text-emerald-700 border-emerald-200';
-      if (spk.selectedSpeakerName.value.includes('めたん')) return 'bg-pink-50 text-pink-700 border-pink-200';
-      if (spk.selectedSpeakerName.value.includes('つむぎ')) return 'bg-amber-50 text-amber-700 border-amber-200';
-      return 'bg-purple-50 text-purple-700 border-purple-200';
-    }
-    return spk.selectedVoice.value === 'edge' ? 'bg-indigo-50 text-indigo-700 border-indigo-200' : 'bg-slate-100 text-slate-600 border-slate-200';
+    if (spk.selectedSpeakerName.value.includes('ずんだもん')) return 'bg-emerald-50 text-emerald-700 border-emerald-200';
+    if (spk.selectedSpeakerName.value.includes('めたん')) return 'bg-pink-50 text-pink-700 border-pink-200';
+    if (spk.selectedSpeakerName.value.includes('つむぎ')) return 'bg-amber-50 text-amber-700 border-amber-200';
+    return 'bg-purple-50 text-purple-700 border-purple-200';
   });
 
-  function fallbackWebSpeech(text, isSentence = false) {
+  function playAudioSequence(urlList) {
     return new Promise((resolve) => {
-      if (!window.speechSynthesis || !text) { resolve(); return; }
-      window.speechSynthesis.cancel();
-      let cleanText = (isSentence ? text : stripBrackets(text)).replace(/<[^>]*>/g, '').trim();
-      if (!isSentence && !/[。、！？!?]/.test(cleanText) && /^[\u3040-\u309F\s・~ー]+$/.test(cleanText)) {
-        cleanText = hiraToKata(cleanText);
-      }
-      const utter = new SpeechSynthesisUtterance(cleanText);
-      utter.lang = 'ja-JP';
-      utter.rate = speechRate.value;
-      utter.onend = () => resolve();
-      utter.onerror = () => resolve();
-      window.speechSynthesis.speak(utter);
-    });
-  }
-
-  function playAudioSequence(urlList, text, isSentence) {
-    return new Promise((resolve) => {
-      if (!urlList || !urlList.length) { fallbackWebSpeech(text, isSentence).then(resolve); return; }
       if (activeAudio) { activeAudio.pause(); activeAudio.currentTime = 0; }
+      if (activeResolve) { const prevDone = activeResolve; activeResolve = null; prevDone(); }
+      if (!urlList || !urlList.length) { resolve(); return; }
       let idx = 0, settled = false;
-      const done = () => { if (!settled) { settled = true; resolve(); } };
+      const done = () => { if (!settled) { settled = true; if (activeResolve === done) activeResolve = null; resolve(); } };
+      activeResolve = done;
       function tryNext() {
-        if (idx >= urlList.length) { fallbackWebSpeech(text, isSentence).then(done); return; }
+        if (idx >= urlList.length) { done(); return; }
         const audio = new Audio(urlList[idx++]);
         audio.playbackRate = speechRate.value;
         activeAudio = audio;
@@ -96,7 +75,7 @@ export function createAudioTts({ allCards, activeList, currentIndex, currentLess
 
   function prefetchNextCard() {
     const nextIdx = currentIndex.value + 1;
-    if (!activeList.value || nextIdx >= activeList.value.length || spk.selectedVoice.value !== 'voicevox') return;
+    if (!activeList.value || nextIdx >= activeList.value.length) return;
     const nextCardObj = activeList.value[nextIdx];
     const word = nextCardObj ? stripBrackets(nextCardObj.reading || nextCardObj.term || '').replace(/<[^>]*>/g, '').trim() : '';
     if (word) fetch(`${API_BASE}/api/voicevox?text=${encodeURIComponent(word)}&speaker=${spk.selectedSpeakerId.value || 3}&is_word=1`, { cache: 'force-cache' }).catch(() => {});
@@ -104,14 +83,11 @@ export function createAudioTts({ allCards, activeList, currentIndex, currentLess
 
   async function speak(text, isSentence = false) {
     if (!text) return;
-    if (spk.selectedVoice.value === 'webspeech') { await fallbackWebSpeech(text, isSentence); return; }
     const cleanText = isSentence ? text.replace(/<[^>]*>/g, '').trim() : stripBrackets(text).replace(/<[^>]*>/g, '').trim();
     if (!cleanText) return;
-    const url = spk.selectedVoice.value === 'voicevox'
-      ? `${API_BASE}/api/voicevox?text=${encodeURIComponent(cleanText)}&speaker=${spk.selectedSpeakerId.value || 3}&is_word=${isSentence ? 0 : 1}`
-      : `${API_BASE}/api/edge?text=${encodeURIComponent(cleanText)}`;
+    const url = `${API_BASE}/api/voicevox?text=${encodeURIComponent(cleanText)}&speaker=${spk.selectedSpeakerId.value || 3}&is_word=${isSentence ? 0 : 1}`;
     prefetchNextCard();
-    await playAudioSequence([url], cleanText, isSentence);
+    await playAudioSequence([url]);
   }
 
   async function verifySessionCache(_lesson, cards) {

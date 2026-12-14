@@ -23,7 +23,8 @@ export function getSpeakerCategory(name) {
 
 export function createSpeakerState({ API_BASE, speechRate, updateAudioPaths, getActiveAudio, setActiveAudio }) {
   const storedVoice = localStorage.getItem('preferred_voice') || 'voicevox';
-  const selectedVoice = ref((storedVoice === 'zundamon' || storedVoice === 'shikoku_metan_normal') ? 'voicevox' : storedVoice);
+  const selectedVoice = ref('voicevox');
+  localStorage.setItem('preferred_voice', 'voicevox');
 
   let initId = 3, initName = 'ずんだもん', initStyle = 'ノーマル';
   if (storedVoice === 'shikoku_metan_normal') {
@@ -88,9 +89,9 @@ export function createSpeakerState({ API_BASE, speechRate, updateAudioPaths, get
     previewVoicevoxSpeaker(style.id, `こんにちは！${speaker.name}です。`);
   }
 
-  function setVoice(voice, speakerId = null, speakerName = null, speakerStyle = null) {
-    selectedVoice.value = voice;
-    if (voice === 'voicevox' && speakerId !== null) {
+  function setVoice(_voice, speakerId = null, speakerName = null, speakerStyle = null) {
+    selectedVoice.value = 'voicevox';
+    if (speakerId !== null) {
       selectedSpeakerId.value = speakerId;
       selectedSpeakerName.value = speakerName || 'VOICEVOX';
       selectedSpeakerStyle.value = speakerStyle || 'ノーマル';
@@ -98,7 +99,7 @@ export function createSpeakerState({ API_BASE, speechRate, updateAudioPaths, get
       localStorage.setItem('preferred_speaker_name', selectedSpeakerName.value);
       localStorage.setItem('preferred_speaker_style', selectedSpeakerStyle.value);
     }
-    localStorage.setItem('preferred_voice', selectedVoice.value);
+    localStorage.setItem('preferred_voice', 'voicevox');
     updateAudioPaths();
   }
 

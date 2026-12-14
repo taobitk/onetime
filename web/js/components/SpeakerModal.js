@@ -24,7 +24,7 @@ export const SpeakerModal = {
         <div class="p-3 sm:p-4 bg-slate-50 border-b border-slate-200/70 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
           <div class="relative flex-1 min-w-[200px]">
             <span class="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
-            <input v-model="speakerSearch" type="text"
+            <input v-model="speakerSearch" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
               placeholder="Tìm theo tên nhân vật hoặc phong cách (zunda, metan, kiritan, tsundere, thì thầm...)"
               class="w-full pl-8 pr-8 py-2 text-xs bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500/30 text-slate-800 placeholder-slate-400">
             <button v-if="speakerSearch" @click="speakerSearch = ''" class="absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs">✕</button>
@@ -52,7 +52,7 @@ export const SpeakerModal = {
                   <div>
                     <div class="font-bold text-slate-800 text-sm flex items-center gap-1.5">
                       <span>{{ spk.name }}</span>
-                      <span v-if="selectedVoice === 'voicevox' && selectedSpeakerName === spk.name" class="text-[9px] px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-800 font-bold">Đang chọn</span>
+                      <span v-if="selectedSpeakerName === spk.name" class="text-[9px] px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-800 font-bold">Đang chọn</span>
                     </div>
                     <div class="text-[10px] text-slate-400 font-medium">{{ (spk.styles || []).length }} phong cách biểu cảm</div>
                   </div>
@@ -64,7 +64,7 @@ export const SpeakerModal = {
               </div>
               <div class="flex flex-wrap gap-1.5 items-center">
                 <button v-for="st in (spk.styles || [])" :key="st.id" @click="selectVoicevoxSpeaker(spk, st)"
-                  :class="(selectedVoice === 'voicevox' && selectedSpeakerId === st.id) ? 'bg-purple-600 text-white font-bold shadow-xs ring-2 ring-purple-600/30' : 'bg-slate-100 hover:bg-purple-50 text-slate-700 hover:text-purple-700 border border-slate-200/60'"
+                  :class="(selectedSpeakerId === st.id) ? 'bg-purple-600 text-white font-bold shadow-xs ring-2 ring-purple-600/30' : 'bg-slate-100 hover:bg-purple-50 text-slate-700 hover:text-purple-700 border border-slate-200/60'"
                   class="px-2.5 py-1 text-xs rounded-xl transition-all flex items-center gap-1.5 cursor-pointer"
                   :title="'Chọn phong cách ' + st.name + ' (id=' + st.id + ')'">
                   <span>{{ st.name }}</span><span class="text-[9px] opacity-60 font-mono">#{{ st.id }}</span>

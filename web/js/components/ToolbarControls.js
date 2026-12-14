@@ -6,147 +6,137 @@ export const ToolbarControls = {
   },
   template: `
     <div>
-      <div v-if="allCards.length > 0 && isToolbarHidden && !isFocusMode" class="flex justify-center -my-1">
-        <button @click="toggleToolbar"
-          class="px-3.5 py-1.5 bg-white hover:bg-slate-50 border border-slate-200/90 rounded-full shadow-2xs text-xs font-semibold text-slate-600 hover:text-indigo-600 flex items-center gap-1.5 transition-all">
-          <span>⚙️ Hiện thanh công cụ</span><span>▼</span>
+      <div v-if="allCards.length > 0 && isToolbarHidden && !isFocusMode" class="flex justify-center">
+        <button type="button" data-bind-id="btn-toolbar-show" @click="toggleToolbar"
+          class="btn-focus card-surface min-h-[44px] px-4 rounded-full text-xs font-semibold inline-flex items-center gap-2 cursor-pointer"
+          style="color: var(--fg)">
+          <span>Hiện thanh công cụ</span>
         </button>
       </div>
 
-      <div v-show="allCards.length > 0 && !isFocusMode && !isToolbarHidden"
-        class="bg-white rounded-2xl p-2.5 sm:p-3 border border-slate-200/80 shadow-xs flex flex-col gap-2 transition-all">
+      <div v-show="allCards.length > 0 && !isFocusMode && !isToolbarHidden" class="card-surface rounded-2xl p-3 flex flex-col gap-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center flex-wrap gap-1.5 sm:gap-2">
-            <div class="flex items-center gap-0.5 sm:gap-1 p-1 bg-slate-100 rounded-xl text-xs font-semibold">
-              <button @click="setScope('all')"
-                :class="scopeFilter === 'all' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'"
-                class="px-2 sm:px-2.5 py-1 rounded-lg transition-all">Tất cả ({{ enabledCards.length }})</button>
-              <button @click="setScope('unlearned')"
-                :class="scopeFilter === 'unlearned' ? 'bg-rose-600 text-white shadow-xs' : 'text-slate-600 hover:text-rose-600'"
-                class="px-2 sm:px-2.5 py-1 rounded-lg transition-all">Cần ôn ({{ stats.unlearned }})</button>
-              <button @click="setScope('learned')"
-                :class="scopeFilter === 'learned' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:text-emerald-600'"
-                class="px-2 sm:px-2.5 py-1 rounded-lg transition-all">Đã nhớ ({{ stats.learned }})</button>
-            </div>
+          <div class="flex items-center flex-wrap gap-2">
+            <button type="button" data-bind-id="btn-scope-all" @click="setScope('all')"
+              :class="scopeFilter === 'all' ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 rounded-xl text-xs font-semibold cursor-pointer inline-flex items-center gap-1.5 tabular-nums">
+              <span>Tất cả ({{ enabledCards.length }})</span>
+              <kbd v-if="getBind('btn-scope-all')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-scope-all') }}</kbd>
+            </button>
+            <button type="button" data-bind-id="btn-scope-unlearned" @click="setScope('unlearned')"
+              :class="scopeFilter === 'unlearned' ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 rounded-xl text-xs font-semibold cursor-pointer inline-flex items-center gap-1.5 tabular-nums">
+              <span>Cần ôn ({{ stats.unlearned }})</span>
+              <kbd v-if="getBind('btn-scope-unlearned')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-scope-unlearned') }}</kbd>
+            </button>
+            <button type="button" data-bind-id="btn-scope-learned" @click="setScope('learned')"
+              :class="scopeFilter === 'learned' ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 rounded-xl text-xs font-semibold cursor-pointer inline-flex items-center gap-1.5 tabular-nums">
+              <span>Đã nhớ ({{ stats.learned }})</span>
+              <kbd v-if="getBind('btn-scope-learned')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-scope-learned') }}</kbd>
+            </button>
 
-            <div class="relative inline-flex items-center">
-              <select v-model="selectedTypeFilter" @change="setTypeFilter(selectedTypeFilter)"
-                class="appearance-none bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs px-2.5 sm:px-3 py-1.5 pr-7 rounded-xl border border-slate-200/80 cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all shadow-2xs">
-                <option v-for="t in typeFiltersList" :key="t.key" :value="t.key">🏷️ {{ t.label }} ({{ t.count }})</option>
-              </select>
-              <span class="pointer-events-none absolute right-2 text-[10px] text-slate-400">▼</span>
-            </div>
+            <select v-model="selectedTypeFilter" @change="setTypeFilter(selectedTypeFilter)" aria-label="Lọc loại từ"
+              class="ctrl-border min-h-[44px] px-3 rounded-xl text-base sm:text-xs font-semibold cursor-pointer">
+              <option v-for="t in typeFiltersList" :key="t.key" :value="t.key">{{ t.label }} ({{ t.count }})</option>
+            </select>
           </div>
 
-          <div class="flex items-center gap-1.5 sm:gap-2">
-            <button @click="showLookupModal = true"
-              class="px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-900 text-white transition-all flex items-center gap-1.5 shadow-xs cursor-pointer">
-              <span>📖</span><span>Kho từ</span>
-              <span class="bg-slate-700 text-[10px] px-1.5 py-0.2 rounded-full">{{ enabledCards.length }}</span>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-bind-id="btn-vocab-modal" @click="showLookupModal = true"
+              class="btn-focus min-h-[44px] px-3.5 text-xs font-semibold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 inline-flex items-center gap-2 cursor-pointer tabular-nums">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+              <span>Kho từ</span>
+              <span class="px-1.5 py-0.5 rounded-md text-xs font-bold bg-white text-slate-800">{{ enabledCards.length }}</span>
+              <kbd v-if="getBind('btn-vocab-modal')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-vocab-modal') }}</kbd>
             </button>
-            <label class="px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 transition-all flex items-center gap-1.5 cursor-pointer shadow-2xs">
-              <span>📂</span><span class="hidden sm:inline">Nạp bài</span>
-              <input type="file" multiple accept=".json" class="hidden" @change="handleFileUpload">
+            <label class="btn-focus min-h-[44px] px-3.5 text-xs font-semibold rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 inline-flex items-center gap-1.5 cursor-pointer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              <span>Nạp bài</span>
+              <input type="file" multiple accept=".json" class="hidden" @change="handleFileUpload" aria-label="Nạp file bài học JSON">
             </label>
-            <a href="/pages/luyen_the_te.html"
-              class="px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 transition-all flex items-center gap-1.5 cursor-pointer shadow-2xs">
-              <span>⚡</span><span class="hidden sm:inline">Luyện thể て</span>
-            </a>
-            <button @click="toggleToolbar"
-              class="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-xl transition-all cursor-pointer"
-              title="Thu gọn thanh công cụ">▲</button>
+            <button type="button" data-bind-id="btn-toolbar-hide" @click="toggleToolbar" aria-label="Thu gọn thanh công cụ"
+              class="btn-focus min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
           </div>
         </div>
 
-        <div class="h-px bg-slate-100 w-full"></div>
+        <div class="h-px w-full bg-slate-100"></div>
 
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center flex-wrap gap-1.5 sm:gap-2">
-            <div class="flex items-center gap-0.5 sm:gap-1 bg-slate-100 p-1 rounded-xl">
-              <button @click="setMode('jp-to-vn')"
-                :class="practiceMode === 'jp-to-vn' ? 'bg-white text-indigo-700 font-bold shadow-2xs' : 'text-slate-500'"
-                class="px-2 sm:px-2.5 py-1 text-xs rounded-lg transition-all">🇯🇵 → 🇻🇳</button>
-              <button @click="setMode('vn-to-jp')"
-                :class="practiceMode === 'vn-to-jp' ? 'bg-white text-indigo-700 font-bold shadow-2xs' : 'text-slate-500'"
-                class="px-2 sm:px-2.5 py-1 text-xs rounded-lg transition-all">🇻🇳 → 🇯🇵</button>
-            </div>
+          <div class="flex items-center flex-wrap gap-2">
+            <button type="button" data-bind-id="btn-mode-jp" @click="setMode('jp-to-vn')"
+              :class="practiceMode === 'jp-to-vn' ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl cursor-pointer">JP → VN</button>
+            <button type="button" data-bind-id="btn-mode-vn" @click="setMode('vn-to-jp')"
+              :class="practiceMode === 'vn-to-jp' ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl cursor-pointer">VN → JP</button>
 
-            <button @click="toggleFurigana"
-              :class="showFurigana ? 'bg-indigo-50 text-indigo-700 border-indigo-200' : 'bg-slate-100 text-slate-500 border-transparent'"
-              class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-xl border transition-all flex items-center gap-1 cursor-pointer">
-              <span class="font-jp font-bold">ふ</span>
-              <span class="text-[10px] px-1 rounded font-bold" :class="showFurigana ? 'bg-indigo-200 text-indigo-800' : 'bg-slate-200 text-slate-600'">
-                {{ showFurigana ? 'BẬT' : 'TẮT' }}
-              </span>
+            <button type="button" data-bind-id="btn-furigana" @click="toggleFurigana"
+              :class="showFurigana ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span class="font-jp font-bold">ふ</span><span>{{ showFurigana ? 'BẬT' : 'TẮT' }}</span>
+              <kbd v-if="getBind('btn-furigana')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-furigana') }}</kbd>
             </button>
 
-            <button @click="toggleShuffle"
-              :class="isShuffle ? 'bg-purple-50 text-purple-700 border-purple-200 font-bold' : 'bg-slate-100 text-slate-500 border-transparent'"
-              class="p-1.5 sm:px-2.5 sm:py-1.5 text-xs rounded-xl border transition-all flex items-center gap-1 cursor-pointer">
-              <span>🔀</span><span class="hidden sm:inline">Trộn thẻ</span>
+            <button type="button" data-bind-id="btn-shuffle" @click="toggleShuffle"
+              :class="isShuffle ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Trộn thẻ</span>
+              <kbd v-if="getBind('btn-shuffle')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-shuffle') }}</kbd>
             </button>
 
-            <button @click="toggleBlindMode"
-              :class="isBlindMode ? 'bg-amber-100 text-amber-900 border-amber-300 font-bold shadow-2xs' : 'bg-slate-100 text-slate-500 border-transparent'"
-              class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-xl border transition-all flex items-center gap-1 cursor-pointer">
-              <span>🎧</span><span class="hidden sm:inline">Nghe ẩn</span>
-              <span class="text-[10px] px-1 rounded font-bold" :class="isBlindMode ? 'bg-amber-200 text-amber-900' : 'bg-slate-200 text-slate-600'">
-                {{ isBlindMode ? 'BẬT' : 'TẮT' }}
-              </span>
+            <button type="button" data-bind-id="btn-blind" @click="toggleBlindMode"
+              :class="isBlindMode ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Nghe ẩn: {{ isBlindMode ? 'BẬT' : 'TẮT' }}</span>
+              <kbd v-if="getBind('btn-blind')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-blind') }}</kbd>
             </button>
 
-            <button @click="toggleVietnamese"
-              :class="showVietnamese ? 'bg-emerald-50 text-emerald-800 border-emerald-200 font-bold' : 'bg-slate-100 text-slate-500 border-transparent'"
-              class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-xl border transition-all flex items-center gap-1 cursor-pointer">
-              <span>🇻🇳</span><span class="hidden sm:inline">Dịch:</span>
-              <span class="text-[10px] px-1 rounded font-bold" :class="showVietnamese ? 'bg-emerald-200 text-emerald-900' : 'bg-slate-200 text-slate-600'">
-                {{ showVietnamese ? 'BẬT' : 'TẮT' }}
-              </span>
+            <button type="button" data-bind-id="btn-vn" @click="toggleVietnamese"
+              :class="showVietnamese ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Dịch: {{ showVietnamese ? 'BẬT' : 'TẮT' }}</span>
+              <kbd v-if="getBind('btn-vn')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-vn') }}</kbd>
             </button>
 
-            <div class="relative inline-flex items-center">
-              <select :value="studyMode" @change="setStudyMode($event.target.value)"
-                :class="studyMode === 'verbs3' ? 'bg-amber-50 text-amber-800 border-amber-300 font-bold focus:ring-amber-500' : (studyMode === 'qa' ? 'bg-purple-50 text-purple-800 border-purple-300 font-bold focus:ring-purple-500' : 'bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold border-slate-200/80 focus:ring-indigo-500')"
-                class="appearance-none text-xs px-2.5 sm:px-3 py-1.5 pr-7 rounded-xl border cursor-pointer focus:outline-none focus:ring-2 transition-all shadow-2xs">
-                <option value="vocab">🗂️ Chế độ: Học từ mới</option>
-                <option value="qa">💬 Chế độ: Phản xạ Q&A</option>
-                <option value="verbs3">⚡ Chế độ: Ôn 3 thể động từ</option>
-              </select>
-              <span class="pointer-events-none absolute right-2 text-[10px] opacity-60">▼</span>
-            </div>
+            <select :value="studyMode" @change="setStudyMode($event.target.value)" aria-label="Chọn chế độ học"
+              class="ctrl-border min-h-[44px] text-base sm:text-xs font-semibold px-3 rounded-xl cursor-pointer">
+              <option value="vocab">Chế độ: Học từ mới</option>
+              <option value="qa">Chế độ: Phản xạ Q&amp;A</option>
+              <option value="verbs3">Chế độ: Ôn 3 thể động từ</option>
+            </select>
           </div>
 
-          <div class="flex items-center flex-wrap gap-1.5 sm:gap-2">
-            <button @click="showSpeakerModal = true"
-              class="px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 transition-all flex items-center gap-1.5 cursor-pointer shadow-2xs">
-              <span>{{ getSpeakerIcon(selectedSpeakerName) }}</span>
-              <span class="font-bold max-w-[90px] sm:max-w-[130px] truncate">{{ selectedVoice === 'edge' ? 'Edge-TTS' : (selectedSpeakerName || 'Shikoku Metan') }}</span>
-              <span class="text-[10px] bg-purple-200/80 text-purple-800 px-1.5 py-0.2 rounded font-medium hidden sm:inline">{{ selectedVoice === 'edge' ? 'Tự nhiên' : (selectedSpeakerStyle || 'Nữ') }}</span>
-              <span class="text-[10px] text-purple-400">▾</span>
+          <div class="flex items-center flex-wrap gap-2">
+            <button type="button" data-bind-id="btn-speaker-modal" @click="showSpeakerModal = true"
+              class="btn-focus min-h-[44px] px-3.5 text-xs font-semibold rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 inline-flex items-center gap-1.5 cursor-pointer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              <span class="font-bold max-w-[110px] sm:max-w-[140px] truncate">{{ selectedSpeakerName || 'Shikoku Metan' }}</span>
+              <kbd v-if="getBind('btn-speaker-modal')" class="px-1 text-xs rounded bg-white">{{ getBind('btn-speaker-modal') }}</kbd>
             </button>
-            <button @click="cycleSpeechRate"
-              class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 transition-all flex items-center gap-1 cursor-pointer">
-              <span>🔊</span><span>{{ speechRate }}x</span>
+            <button type="button" data-bind-id="btn-rate" @click="cycleSpeechRate"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 inline-flex items-center gap-1.5 cursor-pointer tabular-nums">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+              <span>{{ speechRate }}x</span>
             </button>
-            <button @click="toggleTtsBar"
-              :class="showTtsBar ? 'bg-emerald-600 text-white font-bold shadow-xs' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'"
-              class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-xl transition-all flex items-center gap-1 cursor-pointer">
-              <span>🎙️</span><span class="hidden sm:inline">Thử giọng</span>
+            <button type="button" data-bind-id="btn-tts-bar" @click="toggleTtsBar"
+              :class="showTtsBar ? 'bg-indigo-50 text-indigo-800' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'"
+              class="btn-focus min-h-[44px] px-3 text-xs font-semibold rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Thử giọng</span>
             </button>
           </div>
         </div>
       </div>
 
-      <div v-show="showTtsBar && !isFocusMode"
-        class="mt-3 bg-gradient-to-r from-emerald-50/90 via-teal-50/90 to-indigo-50/90 border border-emerald-200/80 rounded-2xl p-2 sm:p-2.5 shadow-xs flex items-center gap-2 transition-all">
-        <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs shrink-0 font-bold shadow-2xs">🎙️</div>
-        <input v-model="customTtsText" @keyup.enter="speakCustomText" type="text"
-          placeholder="Nhập bất kỳ từ hoặc câu tiếng Nhật nào để nghe đọc thử (nhấn Enter)..."
-          class="flex-1 bg-white border border-slate-200/90 rounded-xl px-3 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
-        <button @click="speakCustomText" :disabled="!customTtsText.trim()"
-          class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-40 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 shadow-xs transition-all cursor-pointer shrink-0">
-          <span>▶</span><span>Đọc luôn</span>
-        </button>
+      <div v-show="showTtsBar && !isFocusMode" class="mt-3 card-surface rounded-2xl p-3 flex items-center gap-2">
+        <input v-model="customTtsText" @keyup.enter="speakCustomText" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Nhập câu tiếng Nhật để đọc thử"
+          placeholder="Nhập bất kỳ từ hoặc câu tiếng Nhật nào để nghe đọc thử (Enter)..."
+          class="ctrl-border flex-1 min-h-[44px] rounded-xl px-3.5 py-2 text-base sm:text-sm">
+        <button type="button" @click="speakCustomText" :disabled="!customTtsText.trim()"
+          class="btn-focus min-h-[44px] px-4 disabled:opacity-40 text-white rounded-xl text-xs font-bold cursor-pointer shrink-0"
+          style="background: var(--primary)">Đọc luôn</button>
       </div>
     </div>
   `,

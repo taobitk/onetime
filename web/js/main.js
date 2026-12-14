@@ -3,6 +3,7 @@ import { createAudioTts, cardExamples } from './audio_tts.js';
 import { createSessionStore } from './session_store.js';
 import { createLessonLoader, sanitizeLessonName } from './lesson_loader.js';
 import { createVerbs3Engine } from './verbs3_engine.js';
+import { createKeybindManager } from './keybind_manager.js';
 import { gradeQaCard, gradeVocabCard, hasBypassInput } from './quiz_engine.js';
 import { createVocabHelpers } from './vocab_helpers.js';
 import { HeaderBar } from './components/HeaderBar.js';
@@ -77,8 +78,8 @@ createApp({
     });
 
     const inputStatusClass = computed(() => {
-      if (!validationFeedback.value) return 'border-slate-200 bg-white text-slate-800';
-      return validationFeedback.value.passed ? 'bg-emerald-50 border-2 border-emerald-500 text-emerald-800' : 'bg-rose-50 border-2 border-rose-500 text-rose-800 shake-effect';
+      if (!validationFeedback.value) return '';
+      return validationFeedback.value.passed ? 'bg-indigo-50/40 border-2 border-indigo-600 text-indigo-950' : 'bg-rose-50 border-2 border-rose-700 text-rose-950 shake-effect';
     });
 
     const tts = createAudioTts({ allCards, activeList, currentIndex, currentLesson, speechRate, sanitizeLessonName });
@@ -148,22 +149,17 @@ createApp({
       else if (name === 'answer') answerInputRef.value = el;
     }
 
+    const kb = createKeybindManager({
+      storageKey: 'minna_keybinds',
+      releaseFocus: () => { if (document.activeElement?.blur) document.activeElement.blur(); },
+    });
+
     function handleKeydown(e) {
-      if (tts.showSpeakerModal.value) { if (e.key === 'Escape') tts.showSpeakerModal.value = false; return; }
-      if (showLookupModal.value) { if (e.key === 'Escape') showLookupModal.value = false; return; }
-      const tag = document.activeElement?.tagName.toLowerCase();
-      if (tag === 'input' || tag === 'textarea') return;
-      if (studyMode.value === 'verbs3') {
-        if (e.key === '1') { e.preventDefault(); verbs3.speakForm('masu'); return; }
-        if (e.key === '2') { e.preventDefault(); verbs3.speakForm('vru'); return; }
-        if (e.key === '3') { e.preventDefault(); verbs3.speakForm('vte'); return; }
-        if (e.key === '4' || e.key.toLowerCase() === 'p') { e.preventDefault(); verbs3.play3FormsChain(); return; }
+      if (e.key === 'Escape') {
+        if (tts.showSpeakerModal.value) { tts.showSpeakerModal.value = false; return; }
+        if (showLookupModal.value) { showLookupModal.value = false; return; }
       }
-      if (e.code === 'KeyA' || e.key === 'ArrowLeft') { e.preventDefault(); prevCard(); }
-      else if (e.code === 'KeyD' || e.key === 'ArrowRight') { e.preventDefault(); nextCard(); }
-      else if (e.code === 'Space') { e.preventDefault(); handleCheckOrNext(); }
-      else if (e.key === '1' && currentCard.value) { e.preventDefault(); const i = masteredTerms.value.indexOf(currentCard.value.term); if (i >= 0) { masteredTerms.value.splice(i, 1); sessionStore.saveMasteredState(); } }
-      else if (e.key === '2' && currentCard.value) { e.preventDefault(); if (!vocabHelpers.isCardMastered(currentCard.value.term)) { masteredTerms.value.push(currentCard.value.term); sessionStore.saveMasteredState(); } }
+      kb.handleKeydown(e);
     }
 
     let pingTimer = null;
@@ -195,6 +191,7 @@ createApp({
       getPromptRubyHtml: (card) => (!card ? '' : ((!showFurigana.value && !isAnswerRevealed.value) || !card.reading || card.reading === card.term ? card.term : `<ruby>${card.term}<rt>${card.reading}</rt></ruby>`)),
       getVocabFontSizeClass: (card) => { const m = Math.max((card?.term || '').length, (card?.reading || '').length); return m <= 4 ? 'text-3xl sm:text-5xl' : (m <= 7 ? 'text-2xl sm:text-4xl' : (m <= 11 ? 'text-xl sm:text-3xl' : (m <= 16 ? 'text-lg sm:text-2xl' : 'text-base sm:text-xl'))); },
       ...vocabHelpers, ...tts, ...loader, ...verbs3,
+      kbPopover: kb.popover, getBind: kb.getBind, startCapture: kb.startCapture, removeBind: kb.removeBind, closePopover: kb.closePopover,
     };
 
     provide('app', ctx);

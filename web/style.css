@@ -1,26 +1,30 @@
-body {
-  font-family: 'Inter', sans-serif;
+:root {
+  --bg: oklch(0.984 0.003 247.9);
+  --fg: oklch(0.208 0.042 265.8);
+  --card: oklch(1.000 0 0);
+  --muted: oklch(0.968 0.007 247.9);
+  --muted-fg: oklch(0.446 0.030 256.8);
+  --primary: oklch(0.511 0.262 276.9);
+  --accent-bg: oklch(0.930 0.034 272.8);
+  --accent-fg: oklch(0.398 0.195 277.4);
+  --border: oklch(0.910 0.010 250.0);
+  --input-border: oklch(0.740 0.020 255.0);
 }
 
-/* ==========================================================================
-   TỰ ĐỘNG CĂN GIỮA TOÀN TRANG KHI THU GỌN HOẶC TRÊN MÀN HÌNH LỚN
-   ========================================================================== */
-html,
-body {
-  min-height: 100vh;
+html, body { min-height: 100vh; }
+body { background: var(--bg); color: var(--fg); font-family: 'Inter', system-ui, sans-serif; }
+h1, h2 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+.font-jp { font-family: 'Noto Sans JP', sans-serif; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.ctrl-border { border: 1.5px solid var(--input-border); background: var(--card); color: var(--fg); }
+.card-surface { background: var(--card); border: 1px solid var(--border); box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04); }
+.btn-focus:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
-#app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
+#app { min-height: 100vh; display: flex; flex-direction: column; }
 
-/* 
-   main được thiết lập tự động căn giữa theo cả chiều dọc và chiều ngang.
-   Khi ẩn Header hoặc Toolbar (thu gọn), nội dung sẽ tự động trượt ra chính giữa trang (center).
-   Dùng 'safe center' để nếu nội dung dài hơn màn hình (mobile) thì tự động cuộn bình thường, không bị khuất phần đầu.
-*/
 main {
   flex: 1 1 auto !important;
   display: flex !important;
@@ -30,78 +34,21 @@ main {
   margin-top: auto !important;
   margin-bottom: auto !important;
   width: 100%;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.font-jp {
-  font-family: 'Noto Sans JP', sans-serif;
-}
+ruby { ruby-align: center; ruby-position: over; white-space: nowrap; }
+rt { font-size: 0.55em; font-weight: 600; color: var(--primary); user-select: none; transform: translateY(-2px); white-space: nowrap; }
+.vocab-ruby-wrap { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; max-width: 100%; }
 
-ruby {
-  ruby-align: center;
-  ruby-position: over;
-  white-space: nowrap;
-}
-
-rt {
-  font-size: 0.55em;
-  font-weight: 600;
-  color: #6366f1;
-  user-select: none;
-  transform: translateY(-2px);
-  white-space: nowrap;
-}
-
-.vocab-ruby-wrap {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  white-space: nowrap;
-  max-width: 100%;
-}
-
-.shake-effect {
-  animation: shake 0.4s cubic-bezier(.36, .07, .19, .97) both;
-}
-
+.shake-effect { animation: shake 0.4s cubic-bezier(.36, .07, .19, .97) both; }
 @keyframes shake {
-
-  10%,
-  90% {
-    transform: translate3d(-1px, 0, 0);
-  }
-
-  20%,
-  80% {
-    transform: translate3d(2px, 0, 0);
-  }
-
-  30%,
-  50%,
-  70% {
-    transform: translate3d(-3px, 0, 0);
-  }
-
-  40%,
-  60% {
-    transform: translate3d(3px, 0, 0);
-  }
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-3px, 0, 0); }
+  40%, 60% { transform: translate3d(3px, 0, 0); }
 }
 
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--muted); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--input-border); }

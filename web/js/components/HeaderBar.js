@@ -6,66 +6,71 @@ export const HeaderBar = {
   },
   template: `
     <div>
-      <div v-if="isFocusMode" class="fixed top-2.5 right-2.5 z-40 animate-fade-in">
-        <button @click="toggleFocusMode"
-          class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full shadow-lg text-xs font-bold flex items-center gap-1.5 transition-all">
-          <span>🎯</span><span>Thoát tập trung</span>
+      <div v-if="isFocusMode" class="fixed top-3 right-3 z-40">
+        <button type="button" data-bind-id="btn-focus-exit" @click="toggleFocusMode"
+          class="btn-focus min-h-[44px] px-4 text-white rounded-full shadow-md text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
+          style="background: var(--primary)">
+          <span>Thoát tập trung</span>
+          <kbd v-if="getBind('btn-focus-exit')" class="px-1.5 py-0.5 text-xs rounded border bg-white/20 border-white/40 text-white">{{ getBind('btn-focus-exit') }}</kbd>
         </button>
       </div>
-      <div v-else-if="isHeaderHidden" class="fixed top-0 left-1/2 -translate-x-1/2 z-40 animate-fade-in">
-        <button @click="toggleHeader"
-          class="bg-white/95 backdrop-blur-xs border-b border-x border-slate-200/80 rounded-b-xl px-3 py-1 shadow-xs flex items-center gap-1.5 text-[11px] font-semibold text-slate-600 hover:text-indigo-600 transition-all cursor-pointer">
-          <span>▼ Hiện tiêu đề</span>
+      <div v-else-if="isHeaderHidden" class="fixed top-0 left-1/2 -translate-x-1/2 z-40">
+        <button type="button" data-bind-id="btn-header-show" @click="toggleHeader"
+          class="btn-focus card-surface min-h-[40px] rounded-b-xl px-4 py-1.5 shadow-xs inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
+          style="color: var(--fg)">
+          <span>Hiện tiêu đề</span>
         </button>
       </div>
 
-      <header v-show="!isFocusMode && !isHeaderHidden"
-        class="bg-white border-b border-slate-200/80 sticky top-0 z-30 shadow-xs backdrop-blur-md bg-white/95 transition-all">
-        <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2 sm:py-3 flex items-center justify-between gap-2 sm:gap-3">
-          <div class="flex items-center gap-2 sm:gap-3">
-            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white font-black text-sm sm:text-base shadow-sm shadow-indigo-200 shrink-0 uppercase">
+      <header v-show="!isFocusMode && !isHeaderHidden" class="card-surface border-b sticky top-0 z-30 shadow-xs">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center font-extrabold text-sm shrink-0 uppercase border"
+              style="background: var(--accent-bg); color: var(--accent-fg); border-color: var(--primary)">
               {{ currentLessonBadge }}
             </div>
             <div>
-              <h1 class="text-sm sm:text-base font-bold text-slate-900 leading-tight flex items-center gap-1.5">
-                <span>Từ vựng</span>
-                <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md border border-indigo-100 hidden md:inline">{{ currentLessonDisplay }}</span>
-              </h1>
-              <div class="text-[10px] sm:text-[11px] text-slate-400 font-medium flex items-center gap-1.5 mt-0.5">
+              <div class="flex items-center gap-2">
+                <h1 class="text-2xl font-extrabold tracking-tight leading-tight" style="color: var(--fg)">Từ vựng</h1>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-lg hidden md:inline"
+                  style="background: var(--accent-bg); color: var(--accent-fg)">{{ currentLessonDisplay }}</span>
+              </div>
+              <div class="text-xs font-medium flex items-center gap-2 mt-0.5 tabular-nums" style="color: var(--muted-fg)">
                 <span>{{ currentLessonTitle }}</span>
-                <span class="inline-block w-1 h-1 rounded-full bg-slate-300"></span>
+                <span aria-hidden="true">•</span>
                 <span>{{ allCards.length }} mục từ</span>
               </div>
             </div>
           </div>
 
-          <div class="flex items-center gap-2 sm:gap-4">
+          <div class="flex items-center gap-3">
             <div class="hidden md:flex flex-col items-end gap-1 w-36">
-              <div class="flex justify-between w-full text-[11px] font-semibold text-slate-500">
+              <div class="flex justify-between w-full text-xs font-semibold" style="color: var(--muted-fg)">
                 <span>Tiến độ</span>
-                <span class="text-indigo-600 font-bold">{{ stats.progressPercent }}%</span>
+                <span class="font-bold tabular-nums" style="color: var(--accent-fg)">{{ stats.progressPercent }}%</span>
               </div>
-              <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden border border-slate-200/60">
-                <div class="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 transition-all duration-300 rounded-full"
-                  :style="{ width: stats.progressPercent + '%' }"></div>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1 sm:gap-3 bg-slate-100/90 p-1 sm:p-1.5 rounded-xl border border-slate-200/60 text-center text-xs">
-              <div class="px-1.5 sm:px-2 py-0.5">
-                <div class="text-[9px] sm:text-[10px] uppercase font-bold text-emerald-600 tracking-wider">ĐÃ NHỚ</div>
-                <div class="text-xs sm:text-base font-extrabold text-emerald-700">{{ stats.learned }}</div>
-              </div>
-              <div class="h-5 sm:h-6 w-px bg-slate-200"></div>
-              <div class="px-1.5 sm:px-2 py-0.5">
-                <div class="text-[9px] sm:text-[10px] uppercase font-bold text-rose-500 tracking-wider">CẦN ÔN</div>
-                <div class="text-xs sm:text-base font-extrabold text-rose-600">{{ stats.unlearned }}</div>
+              <div class="w-full h-2 rounded-full overflow-hidden border" style="background: var(--muted); border-color: var(--border)">
+                <div class="h-full rounded-full transition-colors" style="background: var(--primary)" :style="{ width: stats.progressPercent + '%' }"></div>
               </div>
             </div>
 
-            <button @click="toggleHeader"
-              class="p-1 sm:p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-xl transition-all"
-              title="Thu gọn thanh tiêu đề">▲</button>
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl border text-center" style="background: var(--card); border-color: var(--border)">
+              <div class="px-1">
+                <div class="text-xs font-bold" style="color: var(--accent-fg)">Đã nhớ</div>
+                <div class="text-sm sm:text-base font-extrabold tabular-nums" style="color: var(--accent-fg)">{{ stats.learned }}</div>
+              </div>
+              <div class="h-6 w-px" style="background: var(--border)"></div>
+              <div class="px-1">
+                <div class="text-xs font-bold" style="color: var(--muted-fg)">Cần ôn</div>
+                <div class="text-sm sm:text-base font-extrabold tabular-nums" style="color: var(--fg)">{{ stats.unlearned }}</div>
+              </div>
+            </div>
+
+            <button type="button" data-bind-id="btn-header-hide" @click="toggleHeader" aria-label="Thu gọn thanh tiêu đề"
+              class="btn-focus min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border cursor-pointer"
+              style="background: var(--card); color: var(--fg); border-color: var(--input-border)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
           </div>
         </div>
       </header>

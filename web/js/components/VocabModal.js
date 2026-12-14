@@ -44,7 +44,7 @@ export const VocabModal = {
         <div class="p-3 sm:p-4 border-b border-slate-100 bg-slate-50/70 flex flex-wrap items-center justify-between gap-2.5">
           <div class="flex items-center gap-2 flex-1 min-w-[220px] bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-2xs">
             <span class="text-slate-400">🔍</span>
-            <input type="text" v-model="searchQuery" placeholder="Tìm kiếm theo từ vựng, romaji, kanji hoặc nghĩa tiếng Việt..."
+            <input type="text" v-model="searchQuery" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Tìm kiếm theo từ vựng, romaji, kanji hoặc nghĩa tiếng Việt..."
               class="w-full bg-transparent text-xs sm:text-sm text-slate-800 focus:outline-none placeholder:text-slate-400">
             <button v-if="searchQuery" @click="searchQuery = ''" class="text-xs text-slate-400 hover:text-slate-600 px-1">Xóa</button>
           </div>

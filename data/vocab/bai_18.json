@@ -1,0 +1,1240 @@
+[
+  {
+    "id": 1,
+    "term": "できる",
+    "reading": "できる",
+    "romaji": "dekiru",
+    "meaning": "có thể [Nhóm 2: できます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:ability",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "日本語で何が話せる？何ができるの？",
+      "polite": "日本語で何ができますか？",
+      "reading": "にほんごでなにがはなせる？なにができるの？",
+      "romaji": "nihongo de nani ga hanaseru? nani ga dekiru no?",
+      "vietnamese": "Bạn có thể làm gì bằng tiếng Nhật vậy?",
+      "variants": [
+        "nihongo de nani ga dekiru no",
+        "nani ga dekiru",
+        "co the lam gi"
+      ]
+    },
+    "answer": {
+      "short": "ひらがなとカタカナが読めるよ。",
+      "reading": "ひらがなとカタカナがよめるよ。",
+      "romaji": "hiragana to katakana ga yomeru yo.",
+      "vietnamese": "Mình có thể đọc được Hiragana và Katakana.",
+      "variants": [
+        "hiragana to katakana ga yomeru yo",
+        "hiragana ga yomeru",
+        "doc duoc hiragana"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "ミラーさんは漢字を読むことができます。",
+        "vietnamese": "Anh Miller có thể đọc được chữ Hán."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "term": "洗う",
+    "reading": "あらう",
+    "romaji": "arau",
+    "meaning": "rửa [Nhóm 1: 洗います]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "ご飯を食べる前に何をするの？",
+      "polite": "食事の前に何をしますか？",
+      "reading": "ごはんをたべるまえになにをするの？",
+      "romaji": "gohan o taberu mae ni nani o suru no?",
+      "vietnamese": "Trước khi ăn cơm bạn làm gì vậy?",
+      "variants": [
+        "gohan o taberu mae ni nani o suru no",
+        "taberu mae ni nani o suru",
+        "truoc khi an lam gi"
+      ]
+    },
+    "answer": {
+      "short": "まず石けんで手を洗うよ。",
+      "reading": "まずせっけんでてをあらうよ。",
+      "romaji": "mazu sekken de te o arau yo.",
+      "vietnamese": "Trước tiên mình rửa tay bằng xà phòng.",
+      "variants": [
+        "mazu sekken de te o arau yo",
+        "te o arau",
+        "rua tay"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "毎日寝る前に顔を洗います。",
+        "vietnamese": "Mỗi ngày trước khi đi ngủ tôi đều rửa mặt."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "term": "弾く",
+    "reading": "ひく",
+    "romaji": "hiku",
+    "meaning": "chơi (nhạc cụ) [Nhóm 1: 弾きます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:hobby",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どんな楽器を弾くことができるの？",
+      "polite": "どんな楽器を弾くことができますか？",
+      "reading": "どんながっきをひくことができるの？",
+      "romaji": "donna gakki o hiku koto ga dekiru no?",
+      "vietnamese": "Bạn có thể chơi loại nhạc cụ nào vậy?",
+      "variants": [
+        "donna gakki o hiku koto ga dekiru no",
+        "donna gakki o hiku",
+        "choi nhac cu nao"
+      ]
+    },
+    "answer": {
+      "short": "ギターを少し弾くことができるよ。",
+      "reading": "ギターをすこしひくことができるよ。",
+      "romaji": "gitaa o sukoshi hiku koto ga dekiru yo.",
+      "vietnamese": "Mình có thể chơi đàn guitar một chút.",
+      "variants": [
+        "gitaa o sukoshi hiku koto ga dekiru yo",
+        "gitaa o hiku",
+        "choi guitar"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "私はピアノを弾くことができます。",
+        "vietnamese": "Tôi có thể chơi đàn piano."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "term": "歌う",
+    "reading": "うたう",
+    "romaji": "utau",
+    "meaning": "hát [Nhóm 1: 歌います]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:hobby",
+      "group:1",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "カラオケでよく何を歌うの？",
+      "polite": "カラオケでよく何を歌いますか？",
+      "reading": "カラオケでよくなにをうたうの？",
+      "romaji": "karaoke de yoku nani o utau no?",
+      "vietnamese": "Ở quán karaoke bạn hay hát gì vậy?",
+      "variants": [
+        "karaoke de yoku nani o utau no",
+        "nani o utau",
+        "hay hat gi"
+      ]
+    },
+    "answer": {
+      "short": "日本の歌をよく歌うよ。",
+      "reading": "にほんのうたをよくうたうよ。",
+      "romaji": "nihon no uta o yoku utau yo.",
+      "vietnamese": "Mình hay hát các bài hát tiếng Nhật.",
+      "variants": [
+        "nihon no uta o yoku utau yo",
+        "nihon no uta o utau",
+        "hat nhac nhat"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "みんなで楽しく歌を歌いましょう。",
+        "vietnamese": "Chúng ta hãy cùng nhau hát thật vui vẻ nhé."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "term": "集める",
+    "reading": "あつめる",
+    "romaji": "atsumeru",
+    "meaning": "sưu tầm, thu thập [Nhóm 2: 集めます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:hobby",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "休みの日に何を集めているの？",
+      "polite": "休みの日に何を集めていますか？",
+      "reading": "やすみのひになにをあつめているの？",
+      "romaji": "yasumi no hi ni nani o atsumete iru no?",
+      "vietnamese": "Vào ngày nghỉ bạn hay sưu tầm thứ gì vậy?",
+      "variants": [
+        "yasumi no hi ni nani o atsumete iru no",
+        "nani o atsumete iru",
+        "suu tam gi"
+      ]
+    },
+    "answer": {
+      "short": "古い切手を集めているんだ。",
+      "reading": "ふるいきってをあつめているんだ。",
+      "romaji": "furui kitte o atsumete iru n da.",
+      "vietnamese": "Mình đang sưu tầm tem cũ.",
+      "variants": [
+        "furui kitte o atsumete iru n da",
+        "kitte o atsumeru",
+        "suu tam tem"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "私の趣味は外国のコインを集めることです。",
+        "vietnamese": "Sở thích của tôi là sưu tầm tiền xu nước ngoài."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "term": "捨てる",
+    "reading": "すてる",
+    "romaji": "suteru",
+    "meaning": "vứt, bỏ đi [Nhóm 2: 捨てます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:daily_life",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "ゴミはどこに捨てるの？",
+      "polite": "ゴミはどこに捨てますか？",
+      "reading": "ゴミはどこにすてるの？",
+      "romaji": "gomi wa doko ni suteru no?",
+      "vietnamese": "Rác thì vứt ở đâu vậy?",
+      "variants": [
+        "gomi wa doko ni suteru no",
+        "doko ni suteru",
+        "vut rac o dau"
+      ]
+    },
+    "answer": {
+      "short": "部屋の隅のゴミ箱に捨てるよ。",
+      "reading": "へやのすみのごみばこにすてるよ。",
+      "romaji": "heya no sumi no gomibako ni suteru yo.",
+      "vietnamese": "Vứt vào thùng rác ở góc phòng ấy.",
+      "variants": [
+        "heya no sumi no gomibako ni suteru yo",
+        "gomibako ni suteru",
+        "vut vao thung rac"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "ここにゴミを捨てないでください。",
+        "vietnamese": "Xin đừng vứt rác ở đây."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "term": "換える",
+    "reading": "かえる",
+    "romaji": "kaeru",
+    "meaning": "đổi [Nhóm 2: 換えます]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:money",
+      "group:2",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこでドルを円に換えるの？",
+      "polite": "どこでドルを円に換えますか？",
+      "reading": "どこでドルをえんにかえるの？",
+      "romaji": "doko de doru o en ni kaeru no?",
+      "vietnamese": "Bạn đổi tiền đô sang tiền yên ở đâu vậy?",
+      "variants": [
+        "doko de doru o en ni kaeru no",
+        "doko de kaeru",
+        "doi tien o dau"
+      ]
+    },
+    "answer": {
+      "short": "空港の銀行で換えるよ。",
+      "reading": "くうこうのぎんこうでかえるよ。",
+      "romaji": "kuukou no ginkou de kaeru yo.",
+      "vietnamese": "Mình đổi ở ngân hàng tại sân bay.",
+      "variants": [
+        "kuukou no ginkou de kaeru yo",
+        "ginkou de kaeru",
+        "doi o ngan hang"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "銀行でお金を円に換えました。",
+        "vietnamese": "Tôi đã đổi tiền sang yên Nhật ở ngân hàng."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "term": "運転する",
+    "reading": "うんてんする",
+    "romaji": "unten suru",
+    "meaning": "lái [Nhóm 3: 運転します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:transport",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "誰が車を運転するの？",
+      "polite": "どなたが車を運転しますか？",
+      "reading": "だれがくるまをうんてんするの？",
+      "romaji": "dare ga kuruma o unten suru no?",
+      "vietnamese": "Ai là người lái xe ô tô vậy?",
+      "variants": [
+        "dare ga kuruma o unten suru no",
+        "dare ga unten suru",
+        "ai lai xe"
+      ]
+    },
+    "answer": {
+      "short": "父が毎日運転しているよ。",
+      "reading": "ちちがまいにちうんてんしているよ。",
+      "romaji": "chichi ga mainichi unten shite iru yo.",
+      "vietnamese": "Bố mình ngày nào cũng lái.",
+      "variants": [
+        "chichi ga mainichi unten shite iru yo",
+        "mainichi unten",
+        "bo lai xe"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "お酒を飲んだら、車を運転してはいけません。",
+        "vietnamese": "Nếu đã uống rượu thì không được lái xe."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "term": "予約する",
+    "reading": "よやくする",
+    "romaji": "yoyaku suru",
+    "meaning": "đặt chỗ, đặt trước [Nhóm 3: 予約します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:travel",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつホテルを予約したの？",
+      "polite": "いつホテルを予約しましたか？",
+      "reading": "いつホテルをよやくしたの？",
+      "romaji": "itsu hoteru o yoyaku shita no?",
+      "vietnamese": "Bạn đã đặt phòng khách sạn khi nào vậy?",
+      "variants": [
+        "itsu hoteru o yoyaku shita no",
+        "itsu yoyaku shita",
+        "dat phong khi nao"
+      ]
+    },
+    "answer": {
+      "short": "きのうネットで予約したよ。",
+      "reading": "きのうネットでよやくしたよ。",
+      "romaji": "kinou netto de yoyaku shita yo.",
+      "vietnamese": "Hôm qua mình đặt qua mạng rồi.",
+      "variants": [
+        "kinou netto de yoyaku shita yo",
+        "yoyaku shita yo",
+        "hom qua dat roi"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "旅行の前にホテルを予約します。",
+        "vietnamese": "Trước chuyến du lịch tôi đặt trước khách sạn."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "term": "見学する",
+    "reading": "けんがくする",
+    "romaji": "kengaku suru",
+    "meaning": "thăm quan với mục đích học tập [Nhóm 3: 見学します]",
+    "level": "N5",
+    "type": "Động từ",
+    "tags": [
+      "topic:study",
+      "group:3",
+      "form:dictionary",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "来週どこを見学するの？",
+      "polite": "来週どこを見学しますか？",
+      "reading": "らいしゅうどこをけんがくするの？",
+      "romaji": "raishuu doko o kengaku suru no?",
+      "vietnamese": "Tuần sau bạn đi tham quan học tập ở đâu vậy?",
+      "variants": [
+        "raishuu doko o kengaku suru no",
+        "doko o kengaku suru",
+        "tham quan o dau"
+      ]
+    },
+    "answer": {
+      "short": "自動車の工場を見学する予定だよ。",
+      "reading": "じどうしゃのこうじょうをけんがくするよていだよ。",
+      "romaji": "jidousha no koujou o kengaku suru yotei da yo.",
+      "vietnamese": "Mình dự định đi tham quan nhà máy ô tô.",
+      "variants": [
+        "jidousha no koujou o kengaku suru yotei da yo",
+        "koujou o kengaku suru",
+        "tham quan nha may"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "あした日本の工場を見学します。",
+        "vietnamese": "Ngày mai tôi sẽ đi tham quan học tập tại nhà máy của Nhật."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "term": "ピアノ",
+    "reading": "ピアノ",
+    "romaji": "piano",
+    "meaning": "đàn piano",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:music",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "誰がピアノを弾くことができるの？",
+      "polite": "どなたがピアノを弾くことができますか？",
+      "reading": "だれがピアノをひくことができるの？",
+      "romaji": "dare ga piano o hiku koto ga dekiru no?",
+      "vietnamese": "Ai có thể chơi đàn piano vậy?",
+      "variants": [
+        "dare ga piano o hiku koto ga dekiru no",
+        "dare ga piano o hiku",
+        "ai choi duoc piano"
+      ]
+    },
+    "answer": {
+      "short": "姉が上手に弾くことができるよ。",
+      "reading": "あねがじょうずにひくことができるよ。",
+      "romaji": "ane ga jouzu ni hiku koto ga dekiru yo.",
+      "vietnamese": "Chị gái mình chơi rất giỏi đấy.",
+      "variants": [
+        "ane ga jouzu ni hiku koto ga dekiru yo",
+        "ane ga hiku",
+        "chi gai choi gioi"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "妹は毎日ピアノを練習しています。",
+        "vietnamese": "Em gái tôi ngày nào cũng luyện tập đàn piano."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "term": "～メートル",
+    "reading": "メートル",
+    "romaji": "meetoru",
+    "meaning": "～ mét",
+    "level": "N5",
+    "type": "Lượng từ",
+    "tags": [
+      "topic:measurement",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "プールで何メートルぐらい泳げる？",
+      "polite": "何メートルぐらい泳ぐことができますか？",
+      "reading": "プールでなんメートルぐらいおよげる？",
+      "romaji": "puuru de nan meetoru gurai oyogeru?",
+      "vietnamese": "Ở hồ bơi bạn bơi được khoảng bao nhiêu mét?",
+      "variants": [
+        "puuru de nan meetoru gurai oyogeru",
+        "nan meetoru oyogeru",
+        "boi bao nhieu met"
+      ]
+    },
+    "answer": {
+      "short": "50メートルぐらい泳げるよ。",
+      "reading": "50メートルぐらいおよげるよ。",
+      "romaji": "gojuu meetoru gurai oyogeru yo.",
+      "vietnamese": "Mình bơi được khoảng 50 mét.",
+      "variants": [
+        "gojuu meetoru gurai oyogeru yo",
+        "gojuu meetoru",
+        "khoang 50 met"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "私は100メートル泳ぐことができます。",
+        "vietnamese": "Tôi có thể bơi được 100 mét."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "term": "国際～",
+    "reading": "こくさい",
+    "romaji": "kokusai",
+    "meaning": "~ quốc tế",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:society",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "国際電話はどこからかけるの？",
+      "polite": "国際電話はどこからかけますか？",
+      "reading": "こくさいでんわはどこからかけるの？",
+      "romaji": "kokusai denwa wa doko kara kakeru no?",
+      "vietnamese": "Gọi điện thoại quốc tế thì gọi từ đâu vậy?",
+      "variants": [
+        "kokusai denwa wa doko kara kakeru no",
+        "kokusai denwa",
+        "goi quoc te tu dau"
+      ]
+    },
+    "answer": {
+      "short": "スマホからすぐかけられるよ。",
+      "reading": "スマホからすぐかけられるよ。",
+      "romaji": "sumaho kara sugu kakerareru yo.",
+      "vietnamese": "Có thể gọi ngay từ điện thoại thông minh đấy.",
+      "variants": [
+        "sumaho kara sugu kakerareru yo",
+        "sumaho kara",
+        "goi tu dien thoai"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "この空港は国際空港です。",
+        "vietnamese": "Sân bay này là sân bay quốc tế."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "term": "現金",
+    "reading": "げんきん",
+    "romaji": "genkin",
+    "meaning": "tiền mặt",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:money",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "何で払うの？",
+      "polite": "何でお支払いになりますか？",
+      "reading": "なんではらうの？",
+      "romaji": "nan de harau no?",
+      "vietnamese": "Bạn thanh toán bằng gì vậy?",
+      "variants": [
+        "nan de harau no",
+        "nan de harau",
+        "thanh toan bang gi"
+      ]
+    },
+    "answer": {
+      "short": "すみません、現金でお願いします。",
+      "reading": "すみません、げんきんでおねがいします。",
+      "romaji": "sumimasen, genkin de onegaishimasu.",
+      "vietnamese": "Xin lỗi, vui lòng thanh toán bằng tiền mặt ạ.",
+      "variants": [
+        "sumimasen genkin de onegaishimasu",
+        "genkin de",
+        "bang tien mat"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "すみませんが、現金で払ってください。",
+        "vietnamese": "Xin lỗi, anh vui lòng thanh toán bằng tiền mặt."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "term": "趣味",
+    "reading": "しゅみ",
+    "romaji": "shumi",
+    "meaning": "sở thích, thú vui",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:hobby",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "あなたの趣味は何？",
+      "polite": "ご趣味は何ですか？",
+      "reading": "あなたのしゅみはなに？",
+      "romaji": "anata no shumi wa nani?",
+      "vietnamese": "Sở thích của bạn là gì vậy?",
+      "variants": [
+        "anata no shumi wa nani",
+        "shumi wa nani",
+        "so thich la gi"
+      ]
+    },
+    "answer": {
+      "short": "私の趣味は写真を撮ることだよ。",
+      "reading": "わたしのしゅみはしゃしんをとることだよ。",
+      "romaji": "watashi no shumi wa shashin o toru koto da yo.",
+      "vietnamese": "Sở thích của mình là chụp ảnh.",
+      "variants": [
+        "watashi no shumi wa shashin o toru koto da yo",
+        "shashin o toru koto",
+        "chup anh"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "趣味は映画を見ることです。",
+        "vietnamese": "Sở thích của tôi là xem phim."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "term": "日記",
+    "reading": "にっき",
+    "romaji": "nikki",
+    "meaning": "nhật ký",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:daily_life",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "いつ日記を書いているの？",
+      "polite": "いつ日記を書いていますか？",
+      "reading": "いつにっきをかいているの？",
+      "romaji": "itsu nikki o kaite iru no?",
+      "vietnamese": "Bạn thường viết nhật ký vào lúc nào vậy?",
+      "variants": [
+        "itsu nikki o kaite iru no",
+        "itsu nikki o kaku",
+        "viet nhat ky khi nao"
+      ]
+    },
+    "answer": {
+      "short": "寝る前にいつも書いているよ。",
+      "reading": "ねるまえにいつもかいているよ。",
+      "romaji": "neru mae ni itsumo kaite iru yo.",
+      "vietnamese": "Trước khi ngủ mình lúc nào cũng viết.",
+      "variants": [
+        "neru mae ni itsumo kaite iru yo",
+        "itsumo kaite iru",
+        "truoc khi ngu"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "寝る前に、日本語で日記を書きます。",
+        "vietnamese": "Trước khi đi ngủ, tôi viết nhật ký bằng tiếng Nhật."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "term": "[お]祈り",
+    "reading": "[お]いのり",
+    "romaji": "oinori",
+    "meaning": "việc cầu nguyện (〜をします: cầu nguyện)",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:culture",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "お寺で何をするの？",
+      "polite": "お寺で何をしますか？",
+      "reading": "おてらでなにをするの？",
+      "romaji": "otera de nani o suru no?",
+      "vietnamese": "Ở chùa bạn làm gì vậy?",
+      "variants": [
+        "otera de nani o suru no",
+        "otera de nani",
+        "o chua lam gi"
+      ]
+    },
+    "answer": {
+      "short": "家族の健康のお祈りをするよ。",
+      "reading": "かぞくのけんこうのおいのりをするよ。",
+      "romaji": "kazoku no kenkou no oinori o suru yo.",
+      "vietnamese": "Mình cầu nguyện cho sức khỏe của gia đình.",
+      "variants": [
+        "kazoku no kenkou no oinori o suru yo",
+        "oinori o suru",
+        "cau nguyen"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "お正月に神社でお祈りをします。",
+        "vietnamese": "Vào dịp Tết, tôi đi cầu nguyện ở đền Thần đạo."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "term": "課長",
+    "reading": "かちょう",
+    "romaji": "kachou",
+    "meaning": "tổ trưởng",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:work",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "課長は今どこにいる？",
+      "polite": "課長は今どちらにいらっしゃいますか？",
+      "reading": "かちょうはいまどこにいる？",
+      "romaji": "kachou wa ima doko ni iru?",
+      "vietnamese": "Tổ trưởng bây giờ đang ở đâu vậy?",
+      "variants": [
+        "kachou wa ima doko ni iru",
+        "kachou wa doko",
+        "to truong o dau"
+      ]
+    },
+    "answer": {
+      "short": "会議室で打ち合わせ中だよ。",
+      "reading": "かいぎしつでうちあわせちゅうだよ。",
+      "romaji": "kaigishitsu de uchiawase chuu da yo.",
+      "vietnamese": "Đang họp trong phòng họp ấy.",
+      "variants": [
+        "kaigishitsu de uchiawase chuu da yo",
+        "kaigishitsu ni iru",
+        "o phong hop"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "課長に資料を見てもらいました。",
+        "vietnamese": "Tôi đã nhờ tổ trưởng xem giúp tài liệu."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "term": "部長",
+    "reading": "ぶちょう",
+    "romaji": "buchou",
+    "meaning": "trưởng phòng",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:work",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "部長はいつ戻ってくるの？",
+      "polite": "部長はいつお戻りになりますか？",
+      "reading": "ぶちょうはいつもちってくるの？",
+      "romaji": "buchou wa itsu modotte kuru no?",
+      "vietnamese": "Khi nào trưởng phòng quay lại vậy?",
+      "variants": [
+        "buchou wa itsu modotte kuru no",
+        "buchou wa itsu",
+        "khi nao truong phong ve"
+      ]
+    },
+    "answer": {
+      "short": "3時ごろ戻る予定だよ。",
+      "reading": "3じごろもどるよていだよ。",
+      "romaji": "sanji goro modoru yotei da yo.",
+      "vietnamese": "Dự kiến khoảng 3 giờ sẽ quay lại.",
+      "variants": [
+        "sanji goro modoru yotei da yo",
+        "sanji goro",
+        "khoang 3 gio"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "部長は今出張で東京にいます。",
+        "vietnamese": "Trưởng phòng hiện đang đi công tác ở Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "term": "社長",
+    "reading": "しゃちょう",
+    "romaji": "shachou",
+    "meaning": "giám đốc",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:work",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "社長はどんな人？",
+      "polite": "社長はどんな方ですか？",
+      "reading": "しゃちょうはどんなひと？",
+      "romaji": "shachou wa donna hito?",
+      "vietnamese": "Giám đốc là người như thế nào vậy?",
+      "variants": [
+        "shachou wa donna hito",
+        "shachou wa donna",
+        "giam doc the nao"
+      ]
+    },
+    "answer": {
+      "short": "とても親切で厳しい人だよ。",
+      "reading": "とてもしんせつできびしいひとだよ。",
+      "romaji": "totemo shinsetsu de kibishii hito da yo.",
+      "vietnamese": "Là người rất thân thiện nhưng cũng nghiêm khắc.",
+      "variants": [
+        "totemo shinsetsu de kibishii hito da yo",
+        "shinsetsu na hito",
+        "rat than thien"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "社長は毎日6時に起きて散歩します。",
+        "vietnamese": "Giám đốc mỗi ngày đều dậy lúc 6 giờ và đi dạo."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "term": "動物",
+    "reading": "どうぶつ",
+    "romaji": "doubutsu",
+    "meaning": "động vật",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:nature",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どんな動物が好き？",
+      "polite": "どんな動物が好きですか？",
+      "reading": "どんなどうぶつがすき？",
+      "romaji": "donna doubutsu ga suki?",
+      "vietnamese": "Bạn thích loài động vật nào?",
+      "variants": [
+        "donna doubutsu ga suki",
+        "doubutsu ga suki",
+        "thich dong vat nao"
+      ]
+    },
+    "answer": {
+      "short": "犬と猫がいちばん好きだよ。",
+      "reading": "いぬとねこがいちばんすきだよ。",
+      "romaji": "inu to neko ga ichiban suki da yo.",
+      "vietnamese": "Mình thích chó và mèo nhất.",
+      "variants": [
+        "inu to neko ga ichiban suki da yo",
+        "inu to neko",
+        "thich cho meo"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "動物の中で、馬がいちばん好きです。",
+        "vietnamese": "Trong các loài động vật, tôi thích ngựa nhất."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "term": "馬",
+    "reading": "うま",
+    "romaji": "uma",
+    "meaning": "ngựa",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:nature",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこで馬に乗ったの？",
+      "polite": "どこで馬に乗りましたか？",
+      "reading": "どこでうまにのったの？",
+      "romaji": "doko de uma ni notta no?",
+      "vietnamese": "Bạn đã cưỡi ngựa ở đâu vậy?",
+      "variants": [
+        "doko de uma ni notta no",
+        "doko de notta",
+        "cuoi ngua o dau"
+      ]
+    },
+    "answer": {
+      "short": "北海道の牧場で乗ったんだ。",
+      "reading": "ほっかいどうのぼくじょうでのったんだ。",
+      "romaji": "hokkaidou no bokujou de notta n da.",
+      "vietnamese": "Mình đã cưỡi ở trang trại tại Hokkaido.",
+      "variants": [
+        "hokkaidou no bokujou de notta n da",
+        "bokujou de notta",
+        "o trang trai hokkaido"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "北海道の牧場で馬に乗りました。",
+        "vietnamese": "Tôi đã cưỡi ngựa ở trang trại tại Hokkaido."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "term": "へえ",
+    "reading": "へえ",
+    "romaji": "hee",
+    "meaning": "Thế à! (dùng để biểu thị sự ngạc nhiên hoặc quan tâm)",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:conversation",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "相手がすごい話をしたとき、何て言う？",
+      "polite": "相手の話に驚いたとき、何と言いますか？",
+      "reading": "あいてがすごいはなしをしたとき、なんていう？",
+      "romaji": "aite ga sugoi hanashi o shita toki, nan te iu?",
+      "vietnamese": "Khi đối phương kể chuyện bất ngờ thú vị, bạn hay cảm thán thế nào?",
+      "variants": [
+        "nan te iu",
+        "hee",
+        "the a"
+      ]
+    },
+    "answer": {
+      "short": "「へえ、すごいですね！」って言うよ。",
+      "reading": "「へえ、すごいですね！」っていうよ。",
+      "romaji": "'hee, sugoi desu ne!' tte iu yo.",
+      "vietnamese": "Mình sẽ nói là \"Thế à, giỏi thật đấy!\".",
+      "variants": [
+        "hee sugoi desu ne",
+        "hee",
+        "the a gioi that"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "「趣味は古い時計を集めることです。」「へえ、それはおもしろいですね。」",
+        "vietnamese": "\"Sở thích của tôi là sưu tầm đồng hồ cổ.\" \"Thế à, hay thật nhỉ.\""
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "term": "それは おもしろいですね。",
+    "reading": "それはおもしろいですね",
+    "romaji": "sore wa omoshiroi desu ne",
+    "meaning": "Hay thật nhỉ.",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:conversation",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "友達が珍しい趣味を話したら、どう反応する？",
+      "polite": "面白い趣味を聞いたとき、どう言いますか？",
+      "reading": "ともだちがめずらしいしゅみをはなしたら、どうはんのうする？",
+      "romaji": "tomodachi ga mezurashii shumi o hanashitara, dou hannou suru?",
+      "vietnamese": "Khi bạn bè kể một sở thích thú vị, bạn phản hồi thế nào?",
+      "variants": [
+        "dou hannou suru",
+        "sore wa omoshiroi desu ne",
+        "hay that nhi"
+      ]
+    },
+    "answer": {
+      "short": "「それはおもしろいですね」って言うよ。",
+      "reading": "「それはおもしろいですね」っていうよ。",
+      "romaji": "'sore wa omoshiroi desu ne' tte iu yo.",
+      "vietnamese": "Mình sẽ nói là \"Hay thật nhỉ\".",
+      "variants": [
+        "sore wa omoshiroi desu ne",
+        "omoshiroi desu ne",
+        "hay that nhi"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "「週末は馬の写真を撮ります。」「それはおもしろいですね。」",
+        "vietnamese": "\"Cuối tuần tôi hay chụp ảnh ngựa.\" \"Hay thật nhỉ.\""
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "term": "なかなか",
+    "reading": "なかなか",
+    "romaji": "nakanaka",
+    "meaning": "khó mà ~, không dễ, mãi mà (dùng với thể phủ định)",
+    "level": "N5",
+    "type": "Phó từ",
+    "tags": [
+      "topic:adverb",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "日本では馬を見るのはどう？",
+      "polite": "日本では馬を見るのはどうですか？",
+      "reading": "にほんではうまをみるのはどう？",
+      "romaji": "nihon de wa uma o miru no wa dou?",
+      "vietnamese": "Việc ngắm ngựa ở Nhật thì thế nào?",
+      "variants": [
+        "nihon de wa uma o miru no wa dou",
+        "uma o miru no wa dou",
+        "ngam ngua o nhat the nao"
+      ]
+    },
+    "answer": {
+      "short": "なかなか見ることができないよ。",
+      "reading": "なかなかみることができないよ。",
+      "romaji": "nakanaka miru koto ga dekinai yo.",
+      "vietnamese": "Khó mà thấy được lắm.",
+      "variants": [
+        "nakanaka miru koto ga dekinai yo",
+        "nakanaka dekinai",
+        "kho ma thay"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "日本ではなかなか馬を見ることができません。",
+        "vietnamese": "Ở Nhật Bản thì rất khó để có thể nhìn thấy ngựa."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "term": "牧場",
+    "reading": "ぼくじょう",
+    "romaji": "bokujou",
+    "meaning": "trang trại chăn nuôi",
+    "level": "N5",
+    "type": "Danh từ",
+    "tags": [
+      "topic:nature",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どこへ行けば馬を見られるの？",
+      "polite": "どこへ行けば馬を見ることができますか？",
+      "reading": "どこへいけばうまをみられるの？",
+      "romaji": "doko e ikeba uma o mirareru no?",
+      "vietnamese": "Đi đâu thì có thể xem được ngựa vậy?",
+      "variants": [
+        "doko e ikeba uma o mirareru no",
+        "doko de mirareru",
+        "xem ngua o dau"
+      ]
+    },
+    "answer": {
+      "short": "大きい牧場へ行けば見られるよ。",
+      "reading": "おおきいぼくじょうへいけばみられるよ。",
+      "romaji": "ookii bokujou e ikeba mirareru yo.",
+      "vietnamese": "Đến trang trại chăn nuôi lớn là xem được đấy.",
+      "variants": [
+        "ookii bokujou e ikeba mirareru yo",
+        "bokujou e ikeba",
+        "o trang trai"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "友達の牧場で馬の写真を撮りました。",
+        "vietnamese": "Tôi đã chụp ảnh ngựa ở trang trại chăn nuôi của bạn tôi."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "term": "ほんとうですか。",
+    "reading": "ほんとうですか",
+    "romaji": "hontou desu ka",
+    "meaning": "Thật không ạ?",
+    "level": "N5",
+    "type": "Cụm từ",
+    "tags": [
+      "topic:conversation",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "驚いたことを聞いたとき、どうやって確認する？",
+      "polite": "相手の話が本当か確認するとき、何と言いますか？",
+      "reading": "おどろいたことをきいたとき、どうやってかくにんする？",
+      "romaji": "odoroita koto o kiita toki, dou yatte kakunin suru?",
+      "vietnamese": "Khi nghe điều bất ngờ muốn xác nhận lại xem có thật không thì nói sao?",
+      "variants": [
+        "dou yatte kakunin suru",
+        "hontou desu ka",
+        "that khong a"
+      ]
+    },
+    "answer": {
+      "short": "「ほんとうですか」って聞くよ。",
+      "reading": "「ほんとうですか」ってきくよ。",
+      "romaji": "'hontou desu ka' tte kiku yo.",
+      "vietnamese": "Mình sẽ hỏi là \"Thật không ạ?\".",
+      "variants": [
+        "hontou desu ka",
+        "hontou",
+        "that khong"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "「来月北海道へ行きます。」「ほんとうですか。いいですね。」",
+        "vietnamese": "\"Tháng sau tôi đi Hokkaido.\" \"Thật không ạ? Thích quá nhỉ.\""
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "term": "ぜひ",
+    "reading": "ぜひ",
+    "romaji": "zehi",
+    "meaning": "nhất định, rất",
+    "level": "N5",
+    "type": "Phó từ",
+    "tags": [
+      "topic:adverb",
+      "tone:polite"
+    ],
+    "question": {
+      "short": "いつ遊びに来たい？",
+      "polite": "いつ遊びに来たいですか？",
+      "reading": "いつあそびにきたい？",
+      "romaji": "itsu asobi ni kitai?",
+      "vietnamese": "Khi nào bạn muốn qua chơi?",
+      "variants": [
+        "itsu asobi ni kitai",
+        "itsu kitai",
+        "khi nao qua choi"
+      ]
+    },
+    "answer": {
+      "short": "来週、ぜひ行きたいです！",
+      "reading": "らいしゅう、ぜひいきたいです！",
+      "romaji": "raishuu, zehi ikitai desu!",
+      "vietnamese": "Tuần sau, nhất định mình rất muốn đi!",
+      "variants": [
+        "raishuu zehi ikitai desu",
+        "zehi ikitai",
+        "tuan sau nhat dinh di"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "ぜひ一度私の牧場へ来てください。",
+        "vietnamese": "Nhất định anh hãy đến trang trại của tôi một lần nhé."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "term": "ビートルズ",
+    "reading": "ビートルズ",
+    "romaji": "biitoruzu",
+    "meaning": "Beatles, một ban nhạc nổi tiếng nước Anh",
+    "level": "N5",
+    "type": "Danh từ riêng",
+    "tags": [
+      "topic:music",
+      "tone:casual"
+    ],
+    "question": {
+      "short": "どの外国のバンドがよく聴かれている？",
+      "polite": "よく聴く外国のバンドは何ですか？",
+      "reading": "どのがいこくのバンドがよくきかれている？",
+      "romaji": "dono gaikoku no bando ga yoku kikarete iru?",
+      "vietnamese": "Ban nhạc nước ngoài nào hay được nghe vậy?",
+      "variants": [
+        "dono gaikoku no bando",
+        "biitoruzu",
+        "ban nhac nao"
+      ]
+    },
+    "answer": {
+      "short": "ビートルズの曲をよく聴くよ。",
+      "reading": "ビートルズのきょくをよくきくよ。",
+      "romaji": "biitoruzu no kyoku o yoku kiku yo.",
+      "vietnamese": "Mình hay nghe nhạc của nhóm Beatles lắm.",
+      "variants": [
+        "biitoruzu no kyoku o yoku kiku yo",
+        "biitoruzu",
+        "nghe beatles"
+      ]
+    },
+    "examples": [
+      {
+        "japanese": "私はビートルズの歌を歌うことができます。",
+        "vietnamese": "Tôi có thể hát các bài hát của ban nhạc Beatles."
+      }
+    ]
+  }
+]

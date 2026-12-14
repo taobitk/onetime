@@ -1,6 +1,7 @@
-import { createApp, ref, computed, nextTick, onMounted, onUnmounted, watch } from './vue_exports.js';
+import { createApp, ref, computed, onMounted, onUnmounted, watch } from './vue_exports.js';
 import { toHiragana } from './text_utils.js';
 import { loadAllVerbsWithMeaning } from './nai_conjugator.js';
+import { createKeybindManager } from './keybind_manager.js';
 
 const ALL_FORMS = [
   { key: 'masu', short: 'ます', label: 'Thể ます', kanaKey: 'masu_kana', kanjiKey: 'masu_kanji', romajiKey: 'masu_romaji' },
@@ -154,22 +155,15 @@ createApp({
       }
     }
 
-    function focusFirstInput() {
-      nextTick(() => {
-        const el = document.querySelector('main form input');
-        if (el) el.focus();
-      });
-    }
+    const kb = createKeybindManager({ releaseFocus });
 
-    function handleGlobalKeydown(e) {
-      if (e.isComposing || mode.value !== 'drill') return;
-      if (e.key === '-') { e.preventDefault(); prevCard(); return; }
-      if (e.key === '=') { e.preventDefault(); nextCard(); return; }
-      if (e.key === '0') { e.preventDefault(); focusFirstInput(); return; }
-      if (e.key === 'Enter' && passed.value && document.activeElement?.tagName !== 'BUTTON') {
-        e.preventDefault();
-        nextCard();
-      }
+    function onGlobalKeydown(e) {
+      kb.handleKeydown(e, () => {
+        if (mode.value === 'drill' && passed.value && document.activeElement?.tagName !== 'BUTTON') {
+          e.preventDefault();
+          nextCard();
+        }
+      });
     }
 
     function checkAnswers() {
@@ -200,14 +194,12 @@ createApp({
       if (!filteredVerbs.value.length) return;
       index.value = (index.value + 1) % filteredVerbs.value.length;
       resetInputs();
-      focusFirstInput();
     }
 
     function prevCard() {
       if (!filteredVerbs.value.length) return;
       index.value = (index.value - 1 + filteredVerbs.value.length) % filteredVerbs.value.length;
       resetInputs();
-      focusFirstInput();
     }
 
     function inputBorder(st) {
@@ -219,11 +211,11 @@ createApp({
     onMounted(async () => {
       verbs.value = await loadAllVerbsWithMeaning();
       if (index.value >= filteredVerbs.value.length) index.value = 0;
-      window.addEventListener('keydown', handleGlobalKeydown);
+      window.addEventListener('keydown', onGlobalKeydown);
       pingTimer = setInterval(() => fetch('/api/ping').catch(() => {}), 30000);
     });
     onUnmounted(() => {
-      window.removeEventListener('keydown', handleGlobalKeydown);
+      window.removeEventListener('keydown', onGlobalKeydown);
       if (pingTimer) clearInterval(pingTimer);
     });
 
@@ -232,6 +224,7 @@ createApp({
       sourceForm, targetKeys, sourceMeta, availableTargets, activeFields, inputs, statuses,
       filteredVerbs, tableRows, current, onSourceChange, toggleTarget,
       speak, playChain, onInput, onEnter, checkAnswers, revealAnswer, nextCard, prevCard, inputBorder,
+      kbPopover: kb.popover, getBind: kb.getBind, startCapture: kb.startCapture, removeBind: kb.removeBind, closePopover: kb.closePopover,
     };
   },
 }).mount('#app');

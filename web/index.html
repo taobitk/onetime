@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,28 +8,18 @@
   <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
-<body
-  class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white">
-
+<body class="min-h-screen flex flex-col antialiased">
   <div id="app" class="flex flex-col min-h-screen">
     <header-bar></header-bar>
 
-    <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-4 py-3 sm:py-6 flex flex-col gap-3 sm:gap-5">
-      <div v-if="loadError"
-        class="bg-amber-50 border-2 border-dashed border-amber-300 rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center gap-3 shadow-xs">
-        <div class="text-3xl">📂</div>
-        <div>
-          <div class="font-bold text-slate-800 text-sm sm:text-base">Chưa tự động nạp được file.json</div>
-          <div class="text-xs text-slate-600 mt-1 max-w-md">Vui lòng chọn file bài học (ví dụ: bai_4.json) từ máy tính:</div>
-        </div>
-        <label
-          class="cursor-pointer px-4 sm:px-5 py-2 sm:py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold rounded-xl shadow-sm transition-all flex items-center gap-2">
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-4 sm:py-6 flex flex-col gap-4">
+      <div v-if="loadError" class="card-surface rounded-2xl p-5 text-center flex flex-col items-center gap-3">
+        <div class="font-bold text-base">Chưa tự động nạp được file.json</div>
+        <div class="text-sm" style="color: var(--muted-fg)">Vui lòng chọn file bài học (ví dụ: bai_4.json) từ máy tính:</div>
+        <label class="btn-focus cursor-pointer min-h-[44px] px-5 py-2.5 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2" style="background: var(--primary)">
           <span>Chọn file bài học (.json)</span>
           <input type="file" multiple accept=".json" class="hidden" @change="handleFileUpload">
         </label>
@@ -42,9 +31,22 @@
 
     <vocab-modal></vocab-modal>
     <speaker-modal></speaker-modal>
-  </div>
 
+    <div v-if="kbPopover.visible" data-keybind-popover
+      class="fixed z-50 rounded-xl shadow-lg px-2.5 py-1.5 flex items-center gap-2 text-xs border"
+      :style="`left:${kbPopover.x}px; top:${kbPopover.y}px; background: var(--card); border-color: var(--primary); color: var(--fg)`">
+      <template v-if="!kbPopover.capturing">
+        <button type="button" @click="startCapture" class="font-bold cursor-pointer px-1.5 py-0.5 rounded" style="background: var(--accent-bg); color: var(--accent-fg)">
+          {{ getBind(kbPopover.bindId) ? `Đổi phím (${getBind(kbPopover.bindId)})` : 'Gán phím' }}
+        </button>
+        <button v-if="getBind(kbPopover.bindId)" type="button" @click="removeBind" class="font-semibold text-rose-700 cursor-pointer px-1">Xóa</button>
+      </template>
+      <template v-else>
+        <span class="font-bold" style="color: var(--accent-fg)">{{ kbPopover.error || 'Nhấn phím... (Esc hủy)' }}</span>
+        <button type="button" @click="closePopover" class="text-xs px-1 cursor-pointer" style="color: var(--muted-fg)">✕</button>
+      </template>
+    </div>
+  </div>
   <script type="module" src="/js/main.js"></script>
 </body>
-
 </html>
